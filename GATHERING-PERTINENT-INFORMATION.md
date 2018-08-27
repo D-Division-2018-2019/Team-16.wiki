@@ -146,6 +146,9 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 ![](https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg)
 
 
+### BLUETOOTH SENSORS
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLn8w8geh-co5DhYmx3681N_DlmeaJrJSs_tfXa3eS37KmstS)
+
 
 
 

@@ -76,7 +76,7 @@ Startt machine a 3-D painting device.
 ![](https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg)
                                                   Fig.4 Eggbot
 
-   _ Eggbot contents_:
+   ### Eggbot contents:
 
     * The eggbot itself fitted with EBB driver board,two stepper motors and the pen arm.
     * One black sharpie marker,ultra-fine point.

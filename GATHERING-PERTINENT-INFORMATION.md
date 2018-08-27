@@ -1,6 +1,6 @@
 # **INTRODUCTION:**
 
- Cylindrical drawing is one of the feather in a cap of Automation and Robotics World. In today's modern world there is a need for alternate and more efficient devices to all the works and labours. So we are on a project to build an automated machine which print,paints and gives texturing on cylindrical objects such as bottles,cup,flower vase,cylindrical mud pots etc.,
+ Cylindrical drawing is one of the feather in a cap of Automation and Robotics World. In today's modern world there is a need for alternate and more efficient devices to all the works and labours. So we are on a project to build an automated machine which prints, paints and gives texturing on cylindrical objects such as bottles, cup, flower vase, cylindrical mud pots etc.,
  
 # **EXISTING SOLUTIONS OF THE PROBLEM:**
 
@@ -67,19 +67,15 @@ Startt machine a 3-D painting device.
    does not allow for a way to control the pen to be lifted off the page.instead images are processed into a single 
    unbroken line.
  
-  1.  **Incredible Drawbot:**
-  
-   Unlike many drawbot designs which make use of flat CNC plotters or wall-mounted cable systems, A stepper motor and 
-   connected shaft within the cardboard linkage orients the pen vertically.For horizantal movement,a stepper motor in a 
-   nearby rotary table slips the paper back and forth beneath the pen because the system only uses two axes,the design
-   does not allow for a way to control the pen to be lifted off the page.instead images are processed into a single 
-   unbroken line.
+ 
 
-  2. **Egg bot:** 
-   
+  ## Eggbot   
     An Egg bot is a compact,easy to use robot thagt uses two precise stepping motors to draw on the surface of spherical 
     and egg-shaped objects. 
     Motion control  artist bruce shapiro created the original Eggbot in 1990.
+![](https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg)
+                                                  Fig.4 Eggbot
+
    _ Eggbot contents_:
 
     * The eggbot itself fitted with EBB driver board,two stepper motors and the pen arm.
@@ -163,4 +159,4 @@ Startt machine a 3-D painting device.
          q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
   3. Fig.3 Crafted with hand- https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG- 
       5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
-
+  4. Fig.4 Eggbot-https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg

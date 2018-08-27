@@ -70,22 +70,24 @@ Startt machine a 3-D painting device.
  
 
   ## Eggbot   
-    An Egg bot is a compact,easy to use robot thagt uses two precise stepping motors to draw on the surface of spherical 
-    and egg-shaped objects. 
-    Motion control  artist bruce shapiro created the original Eggbot in 1990.
+    
 ![](https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg)
                                                   Fig.4 Eggbot
 
-   ### Eggbot contents:
-
-    * The eggbot itself fitted with EBB driver board,two stepper motors and the pen arm.
-    * One black sharpie marker,ultra-fine point.
-    * USB cable
-    * Plug-in. power supply,(9V,1.5A,universal input)
-    * Hex ball drivers,5/64" and 3/32"
-    * button socket cap screw,8-32*3/8"
-    * Rubber washer.
-
+   An EggBot is a compact,easy to use robot that uses two precise stepping motors to draw on the surface of the 
+   spherical 
+   surface and egg-shaped objects.
+   Motion control artist Bruce shapiro created the original EggBot in 1990.
+     
+    ** EggBots Contents: **
+      
+     * The eggBot itself,fitted with EBB driver board,two stepper motors and the pen arm.
+     * One black sharpie marker,ultra-fine point.
+     * USB cable.
+     * Plug-in power supply(9V,1.5A,Universal input)
+     * Hexball drivers.
+     * Button socket cap screw.
+     * Rubber washer.
 
 
 

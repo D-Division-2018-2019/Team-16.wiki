@@ -80,16 +80,11 @@ Startt machine a 3-D painting device.
    Motion control artist Bruce shapiro created the original EggBot in 1990.
      
     ** EggBots Contents: **
-      
-     * The eggBot itself,fitted with EBB driver board,two stepper motors and the pen arm.
-     * One black sharpie marker,ultra-fine point.
-     * USB cable.
-     * Plug-in power supply(9V,1.5A,Universal input)
-     * Hexball drivers.
-     * Button socket cap screw.
-     * Rubber washer.
+     
 
 
+    ** Other DIYs:**
+     
 
 
 

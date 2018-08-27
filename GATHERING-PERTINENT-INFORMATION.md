@@ -66,7 +66,29 @@ Startt machine a 3-D painting device.
    nearby rotary table slips the paper back and forth beneath the pen because the system only uses two axes,the design
    does not allow for a way to control the pen to be lifted off the page.instead images are processed into a single 
    unbroken line.
+ 
+  1.  **Incredible Drawbot:**
+  
+   Unlike many drawbot designs which make use of flat CNC plotters or wall-mounted cable systems, A stepper motor and 
+   connected shaft within the cardboard linkage orients the pen vertically.For horizantal movement,a stepper motor in a 
+   nearby rotary table slips the paper back and forth beneath the pen because the system only uses two axes,the design
+   does not allow for a way to control the pen to be lifted off the page.instead images are processed into a single 
+   unbroken line.
 
+  2. **Egg bot:** 
+   
+    An Egg bot is a compact,easy to use robot thagt uses two precise stepping motors to draw on the surface of spherical 
+    and egg-shaped objects. 
+    Motion control  artist bruce shapiro created the original Eggbot in 1990.
+   _ Eggbot contents_:
+
+    * The eggbot itself fitted with EBB driver board,two stepper motors and the pen arm.
+    * One black sharpie marker,ultra-fine point.
+    * USB cable
+    * Plug-in. power supply,(9V,1.5A,universal input)
+    * Hex ball drivers,5/64" and 3/32"
+    * button socket cap screw,8-32*3/8"
+    * Rubber washer.
 
 
 

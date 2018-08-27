@@ -96,7 +96,11 @@ Startt machine a 3-D painting device.
 |1.       | Stepper motor                    |Converts excitation pulses to phase winding|https://embedjournal.com/stepper-motors-introduction-and-working-principle/|
 |2.       | H-Bridge                         |Allow dc motors to run forward and backward|www.modularcircuits.com/blog/articles/h-bridge-secrets/h-bridges-the-basics|
 |3.	|Pen arm(proximal and distal)	|For hold and grip of the pen	|www.recorderchartsandpens.com/pen-arm/|
-|4.	|Stepper motor controller	|Rotate stepper motor at particular step angle|
+|4.	|Stepper motor controller	|Rotate stepper motor at particular step angle|http://www.servosteppermotor.com/stepper-drive-solutions-1347185.html|
+
+
+
+
 ### STEPPER MOTOR:
 
 

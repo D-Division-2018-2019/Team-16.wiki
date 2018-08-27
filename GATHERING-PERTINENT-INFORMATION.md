@@ -91,6 +91,11 @@ Startt machine a 3-D painting device.
 
 
 # MAIN COMPONENTS AND THEIR DESCRIPTION OF CYLINDRICAL DRAWING ROBOT
+|__Sl.No__|__________Components or Parts Used___________|________Principle_______|_________________Links______________|
+|---------|---------------------------------------------|-------------------------|-------------------------------------|
+
+
+
 ### STEPPER MOTOR:
 
 

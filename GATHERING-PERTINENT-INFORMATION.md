@@ -138,6 +138,16 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 ![](https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg)
 
 
+### STEPPER MOTOR CONTROLLER
+![](https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
+
+
+### PEN ARM
+![](https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg)
+
+
+
+
 
 
 

@@ -51,6 +51,17 @@ _ The latest revolution in inkjet printing_-this helix printer is designed to pr
 4. Hot end.
 5. 3D print.
 6. Print bed.
- 
-   
 
+  **ARTISANS AND CRAFTMAN**:
+
+   In early days cylindrical and spherical hollow objects we designed and painted by artisan and craftsman.
+  
+   ## Source for cylindrical drawing robot:
+##    
+   The information and resources regarding our project are gathered from search engines and much more electronic
+   and web sources such as youtube,social media and many science and related websites such as 
+   instructable.com,forum.adafruit.com etc.,
+   This information wasn't just enough for making an feasible and efficient machine which we were on search,hence we 
+   visited 
+   many nearby industries near Hubli-dharwad and belgaum.
+   The visited industries and institution include central village pottery industry,khanapur(belgaum).

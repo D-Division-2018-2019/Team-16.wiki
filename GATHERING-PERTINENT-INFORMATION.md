@@ -54,6 +54,15 @@ Startt machine a 3-D painting device.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG-5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
 
+ **# DIY PROJECTS**
+     
+   Incredible Drawbot:
+   Unlike many drawbot designs which make use of flat CNC plotters or wall-mounted cable systems, A stepper motor and 
+   connected shaft within the cardboard linkage orients the pen vertically.For horizantal movement,a stepper motor in a 
+   nearby rotary table slips the paper back and forth beneath the pen because the system only uses two axes,the design
+   does not allow for a way to control the pen to be lifted off the page.instead images are processed into a single 
+   unbroken line.
+
 
 
 

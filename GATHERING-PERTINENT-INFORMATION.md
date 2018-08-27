@@ -101,8 +101,8 @@ Startt machine a 3-D painting device.
 |6.     |USB cables|USB cable assemblies are some of the most popular cable types available, used mostly to connect computers to peripheral devices such as cameras, camcorders, printers, scanners, and more|http://www.l-com.com/what-is-a-usb-cable
 |7.     |Wires| transmission of electricity or electrical signals|www.edisontechcenter.org/wires.html|
 |8.     |LCD|It is a p–n junction diode that emits light when activated|https://en.wikipedia.org/wiki/Light-emitting_diode|
-|9.     |Bluetooth sensors|Wireless command and functioning|www.blueradios.com/hardware_sensors.htm
-
+|9.     |Bluetooth sensors|Wireless command and functioning|www.blueradios.com/hardware_sensors.htm|
+|10.|Arduino|Converts computer commands into mechanical energy|https://en.wikipedia.org/wiki/Arduino|
 
 
 ### STEPPER MOTOR:
@@ -119,7 +119,7 @@ Startt machine a 3-D painting device.
 
 
 
-
+Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller. To make the motor shaft turn, first, one electromagnet is given power, which magnetically attracts the gear's teeth. When the gear's teeth are aligned to the first electromagnet, they are slightly offset from the next electromagnet. This means that when the next electromagnet is turned on and the first is turned off, the gear rotates slightly to align with the next one. From there the process is repeated. Each of those rotations is called a "step", with an integer number of steps making a full rotation. In that way, the motor can be turned by a precise angle.
 
 
 

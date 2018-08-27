@@ -105,7 +105,7 @@ Startt machine a 3-D painting device.
 |10.|Arduino|Converts computer commands into mechanical energy|https://en.wikipedia.org/wiki/Arduino|
 
 
-### STEPPER MOTOR:
+### STEPPER MOTOR
 
 
 
@@ -128,7 +128,7 @@ Stepper motors effectively have multiple "toothed" electromagnets arranged aroun
 ### ARDUINO
 
 
-
+![](http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png)
 
 
 Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or Breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project.

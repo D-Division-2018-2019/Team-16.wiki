@@ -58,9 +58,9 @@ Startt machine a 3-D painting device.
                                                            Fig.3 Hand crafted
 
 
- **# DIY PROJECTS**
+#  DIY PROJECTS
      
-   Incredible Drawbot:
+  ##  Incredible Drawbot:
    Unlike many drawbot designs which make use of flat CNC plotters or wall-mounted cable systems, A stepper motor and 
    connected shaft within the cardboard linkage orients the pen vertically.For horizantal movement,a stepper motor in a 
    nearby rotary table slips the paper back and forth beneath the pen because the system only uses two axes,the design

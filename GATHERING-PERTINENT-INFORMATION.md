@@ -17,9 +17,7 @@ The existing solution to this problem are 3-D printers like **STARTT MACHINE**,p
 4. Tone-on-tone.
 
   **STARTT MACHINE**:
-![](https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg)
-
-   Startt machine a 3-D painting device.
+Startt machine a 3-D painting device.
    Which is capable of:
 * Achieve better quality,strength and speed.
 * Easily maintain the 3-D printer when needed.
@@ -34,6 +32,10 @@ The existing solution to this problem are 3-D printers like **STARTT MACHINE**,p
 5. 3D print.
 6. Print bed.
 
+
+![](https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg)
+                      Fig.1 STARTT Machine
+
   **ARTISANS AND CRAFTMAN**:
 
    In early days cylindrical and spherical hollow objects we designed and painted by artisan and craftsman.
@@ -47,3 +49,69 @@ The existing solution to this problem are 3-D printers like **STARTT MACHINE**,p
    visited 
    many nearby industries near Hubli-dharwad and belgaum.
    The visited industries and institution include central village pottery industry,khanapur(belgaum).
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG-5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Reference 
+  1. Fig.1 STARTT machine- https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg
+  2. Fig.2 Crafted with hand-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG- 
+      5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
+

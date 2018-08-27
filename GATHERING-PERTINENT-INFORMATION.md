@@ -99,9 +99,9 @@ Startt machine a 3-D painting device.
 |4.	|Stepper motor controller	|Rotate stepper motor at particular step angle|http://www.servosteppermotor.com/stepper-drive-solutions-1347185.html|
 |5.     |Power source|The primary function of a power supply is to convert electric current from a source to the correct voltage, current, and frequency to power the load|https://en.wikipedia.org/wiki/Power_supply
 |6.     |USB cables|USB cable assemblies are some of the most popular cable types available, used mostly to connect computers to peripheral devices such as cameras, camcorders, printers, scanners, and more|http://www.l-com.com/what-is-a-usb-cable
-|7.     |Wires|
-|8.     |LCD
-|9.     |Bluetooth sensors
+|7.     |Wires| transmission of electricity or electrical signals|www.edisontechcenter.org/wires.html|
+|8.     |LCD|It is a p–n junction diode that emits light when activated|https://en.wikipedia.org/wiki/Light-emitting_diode|
+|9.     |Bluetooth sensors|Wireless command and functioning|www.blueradios.com/hardware_sensors.htm
 
 
 

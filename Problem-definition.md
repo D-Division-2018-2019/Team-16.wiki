@@ -1,8 +1,13 @@
-1. designers:
-2.clients:
-3.Users:
+1.**Designers:** Amogha T.S ;
+              Punit Mahajan ; 
+              Prathik A ;
+              Amogh Sutar ;
 
-|____sl.no____|______Questions such as______|______This question helps THE designer_______|
+2.**Clients:**  Professor. Neha
+
+
+
+|____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
 |1.            |what should be the size of the robot|                                    |
 |2.            |                           |                                             |

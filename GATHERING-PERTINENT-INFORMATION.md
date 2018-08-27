@@ -7,7 +7,7 @@
 
 The existing solution to this problem are 3-D printers like **STARTT MACHINE**,pressing and engraving machine like **helix rotatory inkjet** printer machine the machine or the **artisan's and craftsmen's **traditional way of painting and designing the cylindrical objects
 
-HELIX ROTATORY INKJET PRINTERS[1]:
+**HELIX ROTATORY INKJET PRINTERS[1]:**
 
 
 
@@ -35,6 +35,22 @@ _ The latest revolution in inkjet printing_-this helix printer is designed to pr
 3. Contour print.
 4. Tone-on-tone.
 
-   STARTT MACHINE:
+  **STARTT MACHINE**:
+
+   Startt machine a 3-D painting device.
+   Which is capable of:
+* Achieve better quality,strength and speed.
+* Easily maintain the 3-D printer when needed.
+* choose the right machine for our needs.
+* Upgrade and modify parts for specific applications.
+ 
+  Components of startt machine:
+1. Print display.
+2. Extruder.
+3. cooling fan.
+4. Hot end.
+5. 3D print.
+6. Print bed.
+ 
    
 

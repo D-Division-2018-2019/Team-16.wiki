@@ -81,9 +81,9 @@ Startt machine a 3-D painting device.
      
     ** EggBots Contents: **
      * The eggbot itself is fitted with EBB driver board, two stepper motors and the pen arm.
-     * One black sharpie marker, ultra-fine point.
+     * One black sharpie marker
      * USB cable
-     * Plug-in power supply
+     *  power supply
 
 
     ** Other DIYs:**

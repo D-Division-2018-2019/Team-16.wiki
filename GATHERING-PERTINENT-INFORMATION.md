@@ -91,9 +91,9 @@ Startt machine a 3-D painting device.
 
 
 # MAIN COMPONENTS AND THEIR DESCRIPTION OF CYLINDRICAL DRAWING ROBOT
-|__Sl.No__|__________Components or Parts Used___________|________Principle_______|_________________Links______________|
-|---------|---------------------------------------------|-------------------------|-------------------------------------|
-
+|__Sl.No__|_____Components or Parts Used_____|_____________Principle____________|_________________Links______________|
+|---------|----------------------------------|----------------------------------|-------------------------------------|
+|1.       | Stepper motor                    |Converts excitation pulses to phase winding|https://embedjournal.com/stepper-motors-introduction-and-working-principle/|
 
 
 ### STEPPER MOTOR:

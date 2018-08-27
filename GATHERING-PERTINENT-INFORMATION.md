@@ -1,33 +1,14 @@
 # **INTRODUCTION:**
 
- Cylindrical drawing is one of the feather in a cap of automation and robotics world.in today's modern world there is a need 
- for alternate and more efficient devices to all the works and labours.So we are on a project to build an automated machine which print,paints and gives texturing on cylindrical objects such as bottles,cup,flower vase,cylindrical mud pots etc.,
+ Cylindrical drawing is one of the feather in a cap of Automation and Robotics World.In today's modern world there is a need for alternate and more efficient devices to all the works and labours. So we are on a project to build an automated machine which print,paints and gives texturing on cylindrical objects such as bottles,cup,flower vase,cylindrical mud pots etc.,
  
 # **EXISTING SOLUTIONS OF THE PROBLEM:**
 
 The existing solution to this problem are 3-D printers like **STARTT MACHINE**,pressing and engraving machine like **helix rotatory inkjet** printer machine the machine or the **artisan's and craftsmen's **traditional way of painting and designing the cylindrical objects
 
 **HELIX ROTATORY INKJET PRINTERS[1]:**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-_ The latest revolution in inkjet printing_-this helix printer is designed to print superior quality single or multicolor 
-  images.
-  The helix minimizes part setup time with a single,advanced quick change tooling structure designed for both cylinder and 
-  tapered parts.one can simply import a image,choose the quantity for production and print directly to the product with 
-  user-friendly software.The helix rotatory inkjet printer achieves a superior balance between speed and image quality.
-  The helix is a heavy-duty state-of-the-art machine designed and built by the Inkcups now team in USA.
+   The latest revolution in inkjet printing_-this helix printer is designed to print superior quality single or multicolor 
+  images.The helix minimizes part setup time with a single,advanced quick change tooling structure designed for both cylinder and tapered parts.one can simply import a image,choose the quantity for production and print directly to the product with user-friendly software.The helix rotatory inkjet printer achieves a superior balance between speed and image quality.The helix is a heavy-duty state-of-the-art machine designed and built by the Inkcups now team in USA.
 
   **Innovative printing option in helix machine:**
 1. Top-to-Bottom and full wrap print.
@@ -36,6 +17,7 @@ _ The latest revolution in inkjet printing_-this helix printer is designed to pr
 4. Tone-on-tone.
 
   **STARTT MACHINE**:
+![](https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg)
 
    Startt machine a 3-D painting device.
    Which is capable of:

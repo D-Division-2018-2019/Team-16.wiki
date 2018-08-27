@@ -1,6 +1,6 @@
 # **INTRODUCTION:**
 
- Cylindrical drawing is one of the feather in a cap of Automation and Robotics World.In today's modern world there is a need for alternate and more efficient devices to all the works and labours. So we are on a project to build an automated machine which print,paints and gives texturing on cylindrical objects such as bottles,cup,flower vase,cylindrical mud pots etc.,
+ Cylindrical drawing is one of the feather in a cap of Automation and Robotics World. In today's modern world there is a need for alternate and more efficient devices to all the works and labours. So we are on a project to build an automated machine which print,paints and gives texturing on cylindrical objects such as bottles,cup,flower vase,cylindrical mud pots etc.,
  
 # **EXISTING SOLUTIONS OF THE PROBLEM:**
 
@@ -38,7 +38,9 @@ Startt machine a 3-D painting device.
 
   **ARTISANS AND CRAFTMAN**:
 
-   In early days cylindrical and spherical hollow objects we designed and painted by artisan and craftsman.
+   In early days cylindrical and spherical hollow objects were designed and painted by artisan and craftsman.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
   
    ## Source for cylindrical drawing robot:
 ##    

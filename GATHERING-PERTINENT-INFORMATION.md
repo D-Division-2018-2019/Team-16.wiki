@@ -141,8 +141,21 @@ Startt machine a 3-D painting device.
 
 
 
+**ADVANTAGES:**
+ 
+  1.The cylindrical drawing robot is as easy to use, compact robot that can draw on cylindrical shaped objects.
+  
+  2.industrial chores are made easy by this robot.
+ 
+  3.workers count can be cuttdown.
+ 
+  4.The designs to be painted/sketched can be done more precisely.
 
+  5.Different varieties of sketches can be printed easily.
+ 
+  6.Less consumption of time.
 
+  
 
 
 

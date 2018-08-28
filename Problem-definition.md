@@ -9,7 +9,7 @@
 
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
-|1.            |what should be the dimensions of the robot?|                                    |
+|1.            |what other feature is expected?|                                    |
 |2.            |what should be the speed of machine? |                          |                                             
 |3.             | what should machine draw on cylindrical objects?|      clients objectives     |                                           
 |4.               |what is the budget of the robot?|                                       |
@@ -19,13 +19,48 @@
 |8.                |How is the machine is commended or instructed?|                       |
 |9.                |what kind of drawing is expected                                          |functions   |               
 |                  |                                                |                           |
-   
+###     obtain the information through basic survey and customers interaction and arrive at requirements.
+
+ |__observation and from Lit.Survey__|____requirements_____|                   
+ |----------------------------------|---------------------|
+ | 1.                               |                      |
+|  2.                                |                      |
+ |3.                                 |                      |
+|4.                                   |                      |
 
   1.1 Identify clients objectives
 
 |sl.no|objectives|
 |------------|--------------------|
-|1.          |
+|1.          |Speed/min
+|2.          |Attractive                 |
+|3.          | Desired pattern                    |
+|4.           | Size                   |
+
+
+# Pair wise comparison chart
+|objectives|speed/min|attractive|desired pattern|size|total|
+|----------|---------|----------|----------------|----|-----|
+| speed/min|***      |1         |0               |1   |2    |
+|attractive|0        |***       |0               |1   |1
+|desired pattern|1   |1         |***              |1 |  3    |
+|size|0              | 0        |1                |***|  1   |
+
+# Rank of objective
+* Desired Pattern
+* speed/min
+* Attractive
+* size
+
+## Problem definition version 1.1
+*   Styles and patterns are to be created on cylindrical objects like flower vase ,bottle, glass,
+etc.there is a need for a machine which automates the process
+## 1.3 Identify constraints
+ 1. 
+ 2.
+ 3.
+ 4.
+## problem defination version 1.2
 
 
 
@@ -33,3 +68,11 @@
 
 
 
+
+## 1.3 Establish functions
+1. 
+2.
+3.
+4.
+
+## problem defination version 1.3

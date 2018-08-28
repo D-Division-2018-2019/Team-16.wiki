@@ -17,7 +17,7 @@
 |6.                |what kind of material must be used?|  constraints                  |
 |7.                |In what all axes the pen should move?|                               |
 |8.                |How is the machine is commended or instructed?|                       |
-|9.                |                                               |functions                  |
+|9.                |what kind of drawing is expected                                          |functions   |               
 |                  |                                                |                           |
    
 
@@ -26,3 +26,10 @@
 |sl.no|objectives|
 |------------|--------------------|
 |1.          |
+
+
+
+
+
+
+

@@ -48,13 +48,13 @@ Startt machine a 3-D painting device.
   
    ## Source for cylindrical drawing robot:
 ##    
-   The information and resources regarding our project are gathered from search engines and much more electronic
-   and web sources such as youtube,social media and many science and related websites such as 
-   instructable.com,forum.adafruit.com etc.,
+   The information and resources regarding our project are gathered from search engines and electronic,
+   web sources such as youtube, social media and many science and technology related websites such as 
+   instructable.com, forum.adafruit.com etc.,
    This information wasn't just enough for making an feasible and efficient machine which we were on search,hence we 
    visited 
-   many nearby industries near Hubli-dharwad and belgaum.
-   The visited industries and institution include central village pottery industry,khanapur(belgaum).
+   some industries(large and small scale) near Hubli-dharwad and belgaum
+   and central village pottery industry(CVIP),khanapur(belgaum).
 
 ![figure.3 Sources of cylindrical drawing robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG-5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
                                                           

@@ -23,10 +23,10 @@
 
  |__observation and from Lit.Survey__|____requirements_____|                   
  |----------------------------------|---------------------|
- | 1.                               |                      |
-|  2.                                |                      |
- |3.                                 |                      |
-|4.                                   |                      |
+ | 1. User friendly robot                              |   Digital switches                   |
+|  2. To drive AC source                                |  Adapters                    |
+ |3.To hold the robot to surface                                 | rubber cocks/pads                  |
+|4. To view the process of printing                                  |  LCD Displays                    |
 
   1.1 Identify clients objectives
 

@@ -6,7 +6,7 @@
 2.**Clients:**  Professor. Neha
 
 
-         Table 1. Question on clients required objectives, constraints and function
+  ### Table 1. Question on clients required objectives, constraints and function
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
 |1.            |what other feature is expected?|                                    |
@@ -61,13 +61,10 @@ etc.there is a need for a machine which automates the process
  3.
  4.
 ## problem defination version 1.2
-
-
-
-
-
-
-
+   *  Design a cylindrical drawing robot for industrial usage which should 
+      be attractive,Could draw desired pattern and could continously work for 
+       3 hours efficiently and the budget must not exceed Rupees 4000 and must 
+       automate all the chores.
 
 ## 1.3 Establish functions
 1. 
@@ -76,5 +73,11 @@ etc.there is a need for a machine which automates the process
 4.
 
 ## problem defination version 1.3
+* Design an efficient cylindrical drawing robot for an industry where
+  it can be proficiently used for making different Types of patterns
+  on cylindrical objects. the robot should be capable of working for 
+  3 hours automating all the works and the budget must not exceed rupees
+  4000. The robot must be commanded and instructed through bluetooth devices.
+
 
 

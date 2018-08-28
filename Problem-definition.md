@@ -28,7 +28,7 @@
  |3.To hold the robot to surface                                 | rubber cocks/pads                  |
 |4. To view the process of printing                                  |  LCD Displays                    |
 
-  1.1 Identify clients objectives
+  ### 1.1 Identify clients objectives
 
 |sl.no|objectives|
 |------------|--------------------|
@@ -60,7 +60,7 @@ etc.there is a need for a machine which automates the process
  2. Must be Versatile
  3. It should be Portable
  4. Ergonomic design oriented
-## problem defination version 1.2
+## Problem defination version 1.2
    *  Design a cylindrical drawing robot for industrial usage which should 
       be attractive,Could draw desired pattern and could continously work for 
        3 hours efficiently and the budget must not exceed Rupees 4000 and must 
@@ -72,7 +72,7 @@ etc.there is a need for a machine which automates the process
 3. It should draw all the desired pattern and designs.
 4. The machine should be commanded through bluetooth devices.
 
-## problem defination version 1.3
+## Problem defination version 1.3
 * Design an efficient cylindrical drawing robot for an industry where
   it can be proficiently used for making different Types of patterns
   on cylindrical objects. the robot should be capable of working for 

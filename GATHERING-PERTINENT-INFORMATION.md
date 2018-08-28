@@ -123,7 +123,7 @@ Startt machine a 3-D painting device.
 
 ![](https://c1.staticflickr.com/5/4659/40420024942_07b52f3435_b.jpg)
                             
-                                         Fig.5- Stepper motor [9]
+                                         Fig.5 Stepper motor [9]
 
 
 Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller. To make the motor shaft turn, first, one electromagnet is given power, which magnetically attracts the gear's teeth. When the gear's teeth are aligned to the first electromagnet, they are slightly offset from the next electromagnet. This means that when the next electromagnet is turned on and the first is turned off, the gear rotates slightly to align with the next one. From there the process is repeated. Each of those rotations is called a "step", with an integer number of steps making a full rotation. In that way, the motor can be turned by a precise angle.

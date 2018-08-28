@@ -142,6 +142,8 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 
 ### STEPPER MOTOR CONTROLLER
 ![](https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
+ Motor controller is a device or a group of devices which controls the function of stepper motor.
+
 
 
 ### PEN ARM

@@ -7,7 +7,7 @@
 The existing solution to this problem are 3-D printers like **STARTT MACHINE**,pressing and engraving machine like **helix rotatory inkjet** printer machine the machine or the **artisan's and craftsmen's **traditional way of painting and designing the cylindrical objects
 
 **HELIX ROTATORY INKJET PRINTERS[1]:**
-   The latest revolution in inkjet printing_-this helix printer is designed to print superior quality single or multicolor 
+   The latest revolution in inkjet printing this helix printer is designed to print superior quality single or multicolor 
   images.The helix minimizes part setup time with a single,advanced quick change tooling structure designed for both cylinder and tapered parts.one can simply import a image,choose the quantity for production and print directly to the product with user-friendly software.The helix rotatory inkjet printer achieves a superior balance between speed and image quality.The helix is a heavy-duty state-of-the-art machine designed and built by the Inkcups now team in USA.
 
   **Innovative printing option in helix machine:**

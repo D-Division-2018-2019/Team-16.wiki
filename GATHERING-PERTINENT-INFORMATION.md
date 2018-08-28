@@ -148,30 +148,30 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
                                            Fig.7 H-Bridge [11]
  
 
-H-bridge is an electronic circuit that changes the polarity of voltage applied to load.it allows DC motors to run forward and backward[6]. 
+H-bridge is an electronic circuit that changes the polarity of voltage applied to load.it allows DC motors to run forward and backward[12]. 
 
 
 
 ### STEPPER MOTOR CONTROLLER
 ![](https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
 
-                              Fig.8 Stepper Motor Controller [12]
+                              Fig.8 Stepper Motor Controller [13]
 
- Motor controller is a device or a group of devices which controls the function of stepper motor. Stepper motor drivers convert pulse signals from the controller into motor motion to achieve precise positioning.
+ Motor controller is a device or a group of devices which controls the function of stepper motor. Stepper motor drivers convert pulse signals from the controller into motor motion to achieve precise positioning[14].
 
 
 
 ### PEN ARM
 ![](https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg)
                            
-                                Fig.9 Pen Arm [13]
+                                Fig.9 Pen Arm [15]
  
 The machine mounts its pen at the end of the pen arm, in a piece called the "distal" pen arm.This helps the machine to draw more precisely on 3-D objects.
 ### BLUETOOTH SENSORS
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLn8w8geh-co5DhYmx3681N_DlmeaJrJSs_tfXa3eS37KmstS)
-       Fig.10 Bluetooth Sensors [14]
+       Fig.10 Bluetooth Sensors [16]
       
-Bluetooth is a standard wire-replacement communications protocol primarily designed for low power consumption, with a short range based on low-cost transceiver microchips in each device. Bluetooth sensor is an device which helps to connect our cellphone and the machine for wireless communication.
+Bluetooth is a standard wire-replacement communications protocol primarily designed for low power consumption, with a short range based on low-cost transceiver microchips in each device. Bluetooth sensor is an device which helps to connect our cellphone and the machine for wireless communication[17].
 
 
 ## Cost estimation 
@@ -267,6 +267,18 @@ Bluetooth is a standard wire-replacement communications protocol primarily desig
 
 
   13]  Fig.9 Pen Arm-https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg
+
+
+  14]
+
+
+  15]
+
+
+  16]
+
+
+  17]
 
 
   

@@ -1,6 +1,6 @@
 # **INTRODUCTION:**
 
- Cylindrical drawing is one of the feather in a cap of Automation and Robotics World. In today's modern world there is a need for alternate and more efficient devices to all the works and labours. So we are on a project to build an automated machine which prints, paints and gives texturing on cylindrical objects such as bottles, cup, flower vase, cylindrical mud pots etc.,
+ Cylindrical drawing robot is one of the feather in a cap of Automation and Robotics World. In today's modern world there is a need for alternate and more efficient devices to all the works and labours. So we are on a project to build an automated machine which prints, paints and gives texturing on cylindrical objects such as bottles, cup, flower vase, cylindrical mud pots etc.,
  
 # **EXISTING SOLUTIONS OF THE PROBLEM:**
 

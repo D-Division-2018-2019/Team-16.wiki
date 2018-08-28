@@ -9,7 +9,7 @@
 
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
-|1.            |what should be the size of the robot?|                                    |
+|1.            |what should be the dimensions of the robot?|                                    |
 |2.            |what should be the speed of machine? |                          |                                             
 |3.             | what should machine draw on cylindrical objects?|      clients objectives     |                                           
 |4.               |what is the budget of the robot?|                                       |
@@ -18,4 +18,11 @@
 |7.                |In what all axes the pen should move?|                               |
 |8.                |How is the machine is commended or instructed?|                       |
 |9.                |                                               |functions                  |
-1.1 Identify clients 
+|                  |                                                |                           |
+   
+
+  1.1 Identify clients objectives
+
+|sl.no|objectives|
+|------------|--------------------|
+|1.          |

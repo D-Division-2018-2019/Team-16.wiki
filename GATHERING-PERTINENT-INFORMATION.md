@@ -170,9 +170,12 @@ The machine mounts its pen at the end of the pen arm, in a piece called the "dis
 ### BLUETOOTH SENSORS
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLn8w8geh-co5DhYmx3681N_DlmeaJrJSs_tfXa3eS37KmstS)
        Fig.10 Bluetooth Sensors [14]
- 
+      
+Bluetooth is a standard wire-replacement communications protocol primarily designed for low power consumption, with a short range based on low-cost transceiver microchips in each device. Bluetooth sensor is an device which helps to connect our cellphone and the machine for wireless communication.
+
+
 ## Cost estimation 
-|_________components_________|_price(in INR)_|
+|_________Components_________|_Price(in INR)_|
 |----------------------------|---------------|
 |Stepper Motor|700|
 |Arduino|590|

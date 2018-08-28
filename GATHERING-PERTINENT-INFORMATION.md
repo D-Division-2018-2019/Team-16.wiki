@@ -243,5 +243,4 @@ Fig.8 Stepper Motor Controller
 
 
 
-    10. Fig.8 Stepper motor controller-
-(https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
+    10. Fig.8 Stepper motor controller-(https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)

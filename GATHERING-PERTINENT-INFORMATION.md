@@ -139,39 +139,39 @@ Stepper motors effectively have multiple "toothed" electromagnets arranged aroun
            
                                          Fig.6 Arduino [10]
 
-Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or Breadboards (shields) and other circuits.  The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. 
+Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or Breadboards (shields) and other circuits.  The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++[11]. 
 
 
 ### H-BRIDGE
 ![](https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg)
 
-                                           Fig.7 H-Bridge [11]
+                                           Fig.7 H-Bridge [12]
  
 
-H-bridge is an electronic circuit that changes the polarity of voltage applied to load.it allows DC motors to run forward and backward[12]. 
+H-bridge is an electronic circuit that changes the polarity of voltage applied to load.it allows DC motors to run forward and backward[13]. 
 
 
 
 ### STEPPER MOTOR CONTROLLER
 ![](https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
 
-                              Fig.8 Stepper Motor Controller [13]
+                              Fig.8 Stepper Motor Controller [14]
 
- Motor controller is a device or a group of devices which controls the function of stepper motor. Stepper motor drivers convert pulse signals from the controller into motor motion to achieve precise positioning[14].
+ Motor controller is a device or a group of devices which controls the function of stepper motor. Stepper motor drivers convert pulse signals from the controller into motor motion to achieve precise positioning[15].
 
 
 
 ### PEN ARM
 ![](https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg)
                            
-                                Fig.9 Pen Arm [15]
+                                Fig.9 Pen Arm [16]
  
 The machine mounts its pen at the end of the pen arm, in a piece called the "distal" pen arm.This helps the machine to draw more precisely on 3-D objects.
 ### BLUETOOTH SENSORS
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLn8w8geh-co5DhYmx3681N_DlmeaJrJSs_tfXa3eS37KmstS)
-       Fig.10 Bluetooth Sensors [16]
+       Fig.10 Bluetooth Sensors [17]
       
-Bluetooth is a standard wire-replacement communications protocol primarily designed for low power consumption, with a short range based on low-cost transceiver microchips in each device. Bluetooth sensor is an device which helps to connect our cellphone and the machine for wireless communication[17].
+Bluetooth is a standard wire-replacement communications protocol primarily designed for low power consumption, with a short range based on low-cost transceiver microchips in each device. Bluetooth sensor is an device which helps to connect our cellphone and the machine for wireless communication[18].
 
 
 ## Cost estimation 
@@ -230,6 +230,7 @@ Bluetooth is a standard wire-replacement communications protocol primarily desig
 
    2] http://startt3d.com/index.php/specs/
 
+  
    3]  Fig.1 STARTT machine- https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg
   
   
@@ -241,44 +242,46 @@ Bluetooth is a standard wire-replacement communications protocol primarily desig
       5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
  
 
-   6]  Fig.4 Eggbot-https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg
+   6]  Article on Incredible drawing robot- https://makezine.com/2015/06/23/turn-imac-box-cnc-art-machine/
+
+  
+   7]  Fig.4 Eggbot-https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg
   
 
-   7]  Article on Arduino-https://www.elprocus.com/arduino-basics-and-design/
-  
+   8]  Article on eggbot- https://shop.evilmadscientist.com/productsmenu/171
 
-   8]  Article on H-bridge-https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot- 
-     fb5269
-  
 
    9]  Fig.5 Stepper motor-(https://c1.staticflickr.com/5/4659/40420024942_07b52f3435_b.jpg)
+   
+  
+   10]  Fig.6 Arduino- (http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png) 
+
+
+   11]  Article on Arduino- https://www.elprocus.com/arduino-basics-and-design/
   
 
-
-  10]  Fig.6 Arduino-(http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png)                       
+   12]  Article on H-bridge-https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot- 
+       fb5269
   
+   13]  Fig.7 H-bridge-(https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg
+   
+  
+   14]  Fig.8 Stepper motor controller- (https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
 
 
-  11]  Fig.7 H-bridge-(https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg
+   15]  Article on Stepper motor controller- https://www.orientalmotor.com/stepper-motors/index.html
+
+   
+   16]  Fig.9 Pen Arm-https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg
 
 
+   17]  Fig.10 Bluetooth Sensors- https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLn8w8geh- 
+                 co5DhYmx3681N_DlmeaJrJSs_tfXa3eS37KmstS)
 
-  12]  Fig.8 Stepper motor controller- (https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
-
-
-  13]  Fig.9 Pen Arm-https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg
-
-
-  14]
+   18]   Article on Bluetooth sensors- https://en.wikipedia.org/wiki/Bluetooth
 
 
-  15]
-
-
-  16]
-
-
-  17]
+  
 
 
   

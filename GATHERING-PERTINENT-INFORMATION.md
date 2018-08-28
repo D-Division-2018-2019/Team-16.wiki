@@ -33,15 +33,16 @@ Startt machine a 3-D painting device.
 6. Print bed.
 
 
-![](https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg)
-                      Fig.1 STARTT Machine
-
+![Fig.1 STARTT machine] (https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg   )                                    
+                                        Fig.1 STARTT Machine [2]                     
+           
   **ARTISANS AND CRAFTMAN**:
 
    In early days cylindrical and spherical hollow objects were designed and painted by artisan and craftsman.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
-                                                 Fig.2 Artists and Craftsmen
+![figure.2 Artisans and craftman [2]](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
+                                                
+                                   Fig.2 Artists and Craftsmen [3]
 
   
    ## Source for cylindrical drawing robot:
@@ -54,8 +55,9 @@ Startt machine a 3-D painting device.
    many nearby industries near Hubli-dharwad and belgaum.
    The visited industries and institution include central village pottery industry,khanapur(belgaum).
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG-5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
-                                                           Fig.3 Hand crafted
+![figure.3 Sources of cylindrical drawing robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG-5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
+                                                          
+                                           Fig.3 Hand crafted [4]
 
 
 #  DIY PROJECTS
@@ -65,14 +67,15 @@ Startt machine a 3-D painting device.
    connected shaft within the cardboard linkage orients the pen vertically.For horizantal movement,a stepper motor in a 
    nearby rotary table slips the paper back and forth beneath the pen because the system only uses two axes,the design
    does not allow for a way to control the pen to be lifted off the page.instead images are processed into a single 
-   unbroken line.
+   unbroken line[5].
  
  
 
   ## Eggbot   
     
 ![](https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg)
-                                                  Fig.4 Eggbot
+                                                 
+                                             Fig.4 Eggbot [6]
 
    An EggBot is a compact,easy to use robot that uses two precise stepping motors to draw on the surface of the 
    spherical 
@@ -80,7 +83,7 @@ Startt machine a 3-D painting device.
    Motion control artist Bruce shapiro created the original EggBot in 1990.
    *EggBot contains two stepper motors fitted with EBB driver board and pen arms(proximal and distal).
    * And USB cable with plugin power supply.
-   * hex ball drivers.     
+   * hex ball drivers[7].     
 
 
 
@@ -91,6 +94,8 @@ Startt machine a 3-D painting device.
 
 
 # MAIN COMPONENTS AND THEIR DESCRIPTION OF CYLINDRICAL DRAWING ROBOT
+
+                                 Table.1 Components and their Principle
 |__Sl.No__|_____Components or Parts Used_____|_____________Principle____________|_________________Links______________|
 |---------|----------------------------------|----------------------------------|-------------------------------------|
 |1.       | Stepper motor                    |Converts excitation pulses to phase winding|https://embedjournal.com/stepper-motors-introduction-and-working-principle/|
@@ -116,7 +121,8 @@ Startt machine a 3-D painting device.
 
 
 ![](https://c1.staticflickr.com/5/4659/40420024942_07b52f3435_b.jpg)
-Fig.5- Stepper motor
+                            
+                                         Fig.5- Stepper motor
 
 
 Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller. To make the motor shaft turn, first, one electromagnet is given power, which magnetically attracts the gear's teeth. When the gear's teeth are aligned to the first electromagnet, they are slightly offset from the next electromagnet. This means that when the next electromagnet is turned on and the first is turned off, the gear rotates slightly to align with the next one. From there the process is repeated. Each of those rotations is called a "step", with an integer number of steps making a full rotation. In that way, the motor can be turned by a precise angle.
@@ -129,14 +135,16 @@ Stepper motors effectively have multiple "toothed" electromagnets arranged aroun
 
 
 ![](http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png)
-Fig.6 Arduino
+           
+                                         Fig.6 Arduino
 
 Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or Breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project[5].
 
 
 ### H-BRIDGE
 ![](https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg)
-Fig.7 H-Bridge
+
+                                           Fig.7 H-Bridge
  
 
 H-bridge is an electronic circuit that changes the polarity of voltage applied to load.it allows DC motors to run forward and backward[6]. 
@@ -145,7 +153,8 @@ H-bridge is an electronic circuit that changes the polarity of voltage applied t
 
 ### STEPPER MOTOR CONTROLLER
 ![](https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
-Fig.8 Stepper Motor Controller
+
+                              Fig.8 Stepper Motor Controller
 
  Motor controller is a device or a group of devices which controls the function of stepper motor.
 
@@ -153,6 +162,8 @@ Fig.8 Stepper Motor Controller
 
 ### PEN ARM
 ![](https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg)
+                           
+                                Fig.9 Pen Arm
 
 
 ### BLUETOOTH SENSORS

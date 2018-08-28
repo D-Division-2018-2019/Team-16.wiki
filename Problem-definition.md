@@ -56,10 +56,10 @@
 *   Styles and patterns are to be created on cylindrical objects like flower vase ,bottle, glass,
 etc.there is a need for a machine which automates the process
 ## 1.3 Identify constraints
- 1. 
- 2.
- 3.
- 4.
+ 1. Machine should be Feasible 
+ 2. Must be Versatile
+ 3. It should be Portable
+ 4. Ergonomic design oriented
 ## problem defination version 1.2
    *  Design a cylindrical drawing robot for industrial usage which should 
       be attractive,Could draw desired pattern and could continously work for 

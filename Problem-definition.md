@@ -67,10 +67,10 @@ etc.there is a need for a machine which automates the process
        automate all the chores.
 
 ## 1.3 Establish functions
-1. 
-2.
-3.
-4.
+1. Should be able to work continously for at least  3 hours. 
+2. The robot should be able to move its pen arm in all the axis of cylindrical object.
+3. It should draw all the desired pattern and designs.
+4. The machine should be commanded through bluetooth devices.
 
 ## problem defination version 1.3
 * Design an efficient cylindrical drawing robot for an industry where

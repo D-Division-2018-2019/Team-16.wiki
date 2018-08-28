@@ -6,18 +6,18 @@
 2.**Clients:**  Professor. Neha
 
 
-
+         Table 1. Question on clients required objectives, constraints and function
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
 |1.            |what other feature is expected?|                                    |
-|2.            |what should be the speed of machine? |                          |                                             
-|3.             | what should machine draw on cylindrical objects?|      clients objectives     |                                           
+|2.            |what should be the speed of machine? |      clients objectives                     |                                             
+|3.             | what should machine draw on cylindrical objects?|          |                                           
 |4.               |what is the budget of the robot?|                                       |
-|5.                |what should be the surface bed the machine should work?|                      |
-|6.                |what kind of material must be used?|  constraints                  |
+|5.                |what should be the surface bed the machine should work?|      constraints                |
+|6.                |what kind of material must be used?|                    |
 |7.                |In what all axes the pen should move?|                               |
-|8.                |How is the machine is commended or instructed?|                       |
-|9.                |what kind of drawing is expected                                          |functions   |               
+|8.                |How is the machine is commended or instructed?|             functions           |
+|9.                |what kind of drawing is expected                                          |  |               
 |                  |                                                |                           |
 ###     obtain the information through basic survey and customers interaction and arrive at requirements.
 

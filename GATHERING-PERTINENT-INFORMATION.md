@@ -157,7 +157,7 @@ H-bridge is an electronic circuit that changes the polarity of voltage applied t
 
                               Fig.8 Stepper Motor Controller [12]
 
- Motor controller is a device or a group of devices which controls the function of stepper motor.
+ Motor controller is a device or a group of devices which controls the function of stepper motor. Stepper motor drivers convert pulse signals from the controller into motor motion to achieve precise positioning.
 
 
 
@@ -166,7 +166,7 @@ H-bridge is an electronic circuit that changes the polarity of voltage applied t
                            
                                 Fig.9 Pen Arm [13]
  
-
+The machine mounts its pen at the end of the pen arm, in a piece called the "distal" pen arm.This helps the machine to draw more precisely on 3-D objects.
 ### BLUETOOTH SENSORS
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLn8w8geh-co5DhYmx3681N_DlmeaJrJSs_tfXa3eS37KmstS)
        Fig.10 Bluetooth Sensors [14]

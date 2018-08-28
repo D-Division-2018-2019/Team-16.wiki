@@ -210,24 +210,24 @@ Fig.8 Stepper Motor Controller
 
 
 # Reference 
-  1. Fig.1 STARTT machine- https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg
+   1. Fig.1 STARTT machine- https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg
   
   
-  2. Fig.2 Artisans and craftsman- (https://encrypted-tbn0.gstatic.com/images? 
+   2. Fig.2 Artisans and craftsman- (https://encrypted-tbn0.gstatic.com/images? 
          q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
   
   
-  3. Fig.3 Crafted with hand- https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG- 
+   3. Fig.3 Crafted with hand- https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG- 
       5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
  
 
    4. Fig.4 Eggbot-https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg
   
 
-  5. Article on Arduino-https://www.elprocus.com/arduino-basics-and-design/
+   5. Article on Arduino-https://www.elprocus.com/arduino-basics-and-design/
   
 
-  6. Article on H-bridge-https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot- 
+   6. Article on H-bridge-https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot- 
      fb5269
   
 
@@ -243,4 +243,10 @@ Fig.8 Stepper Motor Controller
 
 
 
-    10. Fig.8 Stepper motor controller-(https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
+    10. Fig.8 Stepper motor controller- (https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
+
+
+    11. Fig.9 Pen Arm-https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg
+
+
+    12. Fig.10

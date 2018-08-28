@@ -17,11 +17,11 @@
 |6.                |what kind of material must be used?|                    |
 |7.                |In what all axes the pen should move?|                               |
 |8.                |How is the machine is commended or instructed?|             functions           |
-|9.                |what kind of drawing is expected                                          |  |               
+|9.                |what kind of drawing is expected?                                          |  |               
 |                  |                                                |                           |
-###     obtain the information through basic survey and customers interaction and arrive at requirements.
+###     Obtain the information through basic survey and customers interaction and arrive at requirements.
 
- |__observation and from Lit.Survey__|____requirements_____|                   
+ |__Observation and from Lit.Survey__|____Requirements_____|                   
  |----------------------------------|---------------------|
  | 1. User friendly robot                              |   Digital switches                   |
 |  2. To drive AC source                                |  Adapters                    |

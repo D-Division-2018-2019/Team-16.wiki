@@ -6,9 +6,9 @@
 
 The existing solution to this problem are 3-D printers like **STARTT MACHINE**,pressing and engraving machine like **helix rotatory inkjet** printer machine the machine or the **artisan's and craftsmen's **traditional way of painting and designing the cylindrical objects
 
-**HELIX ROTATORY INKJET PRINTERS[1]:**
+**HELIX ROTATORY INKJET PRINTERS:**
    The latest revolution in inkjet printing this helix printer.It is designed to print superior quality single or multicolour 
-  images.The helix minimizes part setup time with a single,advanced quick change tooling structure designed for both cylinder and tapered parts.one can simply import a image,choose the quantity for production and print directly to the product with user-friendly software.The helix rotatory inkjet printer achieves a superior balance between speed and image quality.The helix is a heavy-duty state-of-the-art machine designed and built by the Inkcups now team in USA.
+  images.The helix minimizes part setup time with a single,advanced quick change tooling structure designed for both cylinder and tapered parts.one can simply import a image,choose the quantity for production and print directly to the product with user-friendly software.The helix rotatory inkjet printer achieves a superior balance between speed and image quality.The helix is a heavy-duty state-of-the-art machine designed and built by the Inkcups now team in USA [1].
 
   **Innovative printing option in helix machine:**
 1. Top-to-Bottom and full wrap print.
@@ -30,11 +30,12 @@ Startt machine a 3-D painting device.
 3. cooling fan.
 4. Hot end.
 5. 3D print.
-6. Print bed.
+6. Print bed[2].
 
 
-![Fig.1 STARTT machine] (https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg   )                                    
-                                        Fig.1 STARTT Machine [2]                     
+![](https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg)
+
+                                        Fig.1 STARTT Machine [3]                     
            
   **ARTISANS AND CRAFTMAN**:
 
@@ -42,7 +43,7 @@ Startt machine a 3-D painting device.
 
 ![figure.2 Artisans and craftman [2]](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
                                                 
-                                   Fig.2 Artists and Craftsmen [3]
+                                   Fig.2 Artists and Craftsmen [4]
 
   
    ## Source for cylindrical drawing robot:
@@ -57,7 +58,7 @@ Startt machine a 3-D painting device.
 
 ![figure.3 Sources of cylindrical drawing robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG-5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
                                                           
-                                           Fig.3 Hand crafted [4]
+                                           Fig.3 Hand crafted [5]
 
 
 #  DIY PROJECTS
@@ -67,7 +68,7 @@ Startt machine a 3-D painting device.
    connected shaft within the cardboard linkage orients the pen vertically.For horizantal movement,a stepper motor in a 
    nearby rotary table slips the paper back and forth beneath the pen because the system only uses two axes,the design
    does not allow for a way to control the pen to be lifted off the page.instead images are processed into a single 
-   unbroken line[5].
+   unbroken line[6].
  
  
 
@@ -75,7 +76,7 @@ Startt machine a 3-D painting device.
     
 ![](https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg)
                                                  
-                                             Fig.4 Eggbot [6]
+                                             Fig.4 Eggbot [7]
 
    An EggBot is a compact,easy to use robot that uses two precise stepping motors to draw on the surface of the 
    spherical 
@@ -83,7 +84,7 @@ Startt machine a 3-D painting device.
    Motion control artist Bruce shapiro created the original EggBot in 1990.
    *EggBot contains two stepper motors fitted with EBB driver board and pen arms(proximal and distal).
    * And USB cable with plugin power supply.
-   * hex ball drivers[7].     
+   * hex ball drivers[8].     
 
 
 
@@ -122,7 +123,7 @@ Startt machine a 3-D painting device.
 
 ![](https://c1.staticflickr.com/5/4659/40420024942_07b52f3435_b.jpg)
                             
-                                         Fig.5- Stepper motor
+                                         Fig.5- Stepper motor [9]
 
 
 Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller. To make the motor shaft turn, first, one electromagnet is given power, which magnetically attracts the gear's teeth. When the gear's teeth are aligned to the first electromagnet, they are slightly offset from the next electromagnet. This means that when the next electromagnet is turned on and the first is turned off, the gear rotates slightly to align with the next one. From there the process is repeated. Each of those rotations is called a "step", with an integer number of steps making a full rotation. In that way, the motor can be turned by a precise angle.
@@ -136,7 +137,7 @@ Stepper motors effectively have multiple "toothed" electromagnets arranged aroun
 
 ![](http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png)
            
-                                         Fig.6 Arduino
+                                         Fig.6 Arduino [10]
 
 Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or Breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project[5].
 
@@ -144,7 +145,7 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 ### H-BRIDGE
 ![](https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg)
 
-                                           Fig.7 H-Bridge
+                                           Fig.7 H-Bridge [11]
  
 
 H-bridge is an electronic circuit that changes the polarity of voltage applied to load.it allows DC motors to run forward and backward[6]. 
@@ -154,7 +155,7 @@ H-bridge is an electronic circuit that changes the polarity of voltage applied t
 ### STEPPER MOTOR CONTROLLER
 ![](https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
 
-                              Fig.8 Stepper Motor Controller
+                              Fig.8 Stepper Motor Controller [12]
 
  Motor controller is a device or a group of devices which controls the function of stepper motor.
 
@@ -163,12 +164,12 @@ H-bridge is an electronic circuit that changes the polarity of voltage applied t
 ### PEN ARM
 ![](https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg)
                            
-                                Fig.9 Pen Arm
-
+                                Fig.9 Pen Arm [13]
+ 
 
 ### BLUETOOTH SENSORS
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLn8w8geh-co5DhYmx3681N_DlmeaJrJSs_tfXa3eS37KmstS)
-
+                Fig.10 Bluetooth Sensors [14]
  
 ## Cost estimation 
 |_________components_________|_price(in INR)_|
@@ -221,43 +222,48 @@ H-bridge is an electronic circuit that changes the polarity of voltage applied t
 
 
 # Reference 
-   1. Fig.1 STARTT machine- https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg
+   1] Article.1 - Helix Rotatory Inkjet Printer http://www.inkcups.com/equipment/industrial-uv-inkjet-printers/rotary- 
+          inkjet-printer/Default.aspx
+
+   2] http://startt3d.com/index.php/specs/
+
+   3]  Fig.1 STARTT machine- https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg
   
   
-   2. Fig.2 Artisans and craftsman- (https://encrypted-tbn0.gstatic.com/images? 
+   4]  Fig.2 Artisans and craftsman- (https://encrypted-tbn0.gstatic.com/images? 
          q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
   
   
-   3. Fig.3 Crafted with hand- https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG- 
+   5]  Fig.3 Crafted with hand- https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG- 
       5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
  
 
-   4. Fig.4 Eggbot-https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg
+   6]  Fig.4 Eggbot-https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg
   
 
-   5. Article on Arduino-https://www.elprocus.com/arduino-basics-and-design/
+   7]  Article on Arduino-https://www.elprocus.com/arduino-basics-and-design/
   
 
-   6. Article on H-bridge-https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot- 
+   8]  Article on H-bridge-https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot- 
      fb5269
   
 
-   7. Fig.5 Stepper motor-(https://c1.staticflickr.com/5/4659/40420024942_07b52f3435_b.jpg)
+   9]  Fig.5 Stepper motor-(https://c1.staticflickr.com/5/4659/40420024942_07b52f3435_b.jpg)
   
 
 
-   8. Fig.6 Arduino-(http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png)                       
+  10]  Fig.6 Arduino-(http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png)                       
   
 
 
-   9. Fig.7 H-bridge-(https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg
+  11]  Fig.7 H-bridge-(https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg
 
 
 
-    10. Fig.8 Stepper motor controller- (https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
+  12]  Fig.8 Stepper motor controller- (https://c1.staticflickr.com/9/8153/7563629862_7b6cbc7be7_b.jpg)
 
 
-    11. Fig.9 Pen Arm-https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg
+  13]  Fig.9 Pen Arm-https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg
 
 
-    12. Fig.10
+  14]  Fig.10

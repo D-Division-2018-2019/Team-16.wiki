@@ -14,5 +14,8 @@
 |3.             | what should machine draw on cylindrical objects?|      clients objectives     |                                           
 |4.               |what is the budget of the robot?|                                       |
 |5.                |what should be the surface bed the machine should work?|                      |
-|6.                |                                                        |                     |
-|7.                |
+|6.                |what kind of material must be used?|  constraints                  |
+|7.                |In what all axes the pen should move?|                               |
+|8.                |How is the machine is commended or instructed?|                       |
+|9.                |                                               |functions                  |
+1.1 Identify clients 

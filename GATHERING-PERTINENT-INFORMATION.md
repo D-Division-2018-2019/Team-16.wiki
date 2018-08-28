@@ -94,7 +94,7 @@ Startt machine a 3-D painting device.
 
 
 
-# MAIN COMPONENTS AND THEIR DESCRIPTION OF CYLINDRICAL DRAWING ROBOT
+# MAIN COMPONENTS AND THEIR DESCRIPTION 
 
                                  Table.1 Components and their Principle
 |__Sl.No__|_____Components or Parts Used_____|_____________Principle____________|_________________Links______________|
@@ -169,7 +169,7 @@ H-bridge is an electronic circuit that changes the polarity of voltage applied t
 
 ### BLUETOOTH SENSORS
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLn8w8geh-co5DhYmx3681N_DlmeaJrJSs_tfXa3eS37KmstS)
-                Fig.10 Bluetooth Sensors [14]
+       Fig.10 Bluetooth Sensors [14]
  
 ## Cost estimation 
 |_________components_________|_price(in INR)_|

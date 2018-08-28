@@ -116,7 +116,7 @@ Startt machine a 3-D painting device.
 
 
 ![](https://c1.staticflickr.com/5/4659/40420024942_07b52f3435_b.jpg)
-
+Fig.5- Stepper motor
 
 
 Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller. To make the motor shaft turn, first, one electromagnet is given power, which magnetically attracts the gear's teeth. When the gear's teeth are aligned to the first electromagnet, they are slightly offset from the next electromagnet. This means that when the next electromagnet is turned on and the first is turned off, the gear rotates slightly to align with the next one. From there the process is repeated. Each of those rotations is called a "step", with an integer number of steps making a full rotation. In that way, the motor can be turned by a precise angle.
@@ -129,13 +129,14 @@ Stepper motors effectively have multiple "toothed" electromagnets arranged aroun
 
 
 ![](http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png)
-
+Fig.6 Arduino
 
 Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or Breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project[5].
 
 
 ### H-BRIDGE
 ![](https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg)
+Fig.7 H-Bridge
  H-bridge is an electronic circuit that changes the polarity of voltage applied to load.it allows DC motors to run forward and backward[6]. 
 
 
@@ -211,4 +212,9 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
       5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
   4. Fig.4 Eggbot-https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg
   5. Article on Arduino-https://www.elprocus.com/arduino-basics-and-design/
-  6. Article on H-bridge-https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot-fb5269
+  6. Article on H-bridge-https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot- 
+     fb5269
+  7.Fig.5 
+  8.Fig.6
+  9.Fig.7
+ 10.Fig.8

@@ -136,6 +136,8 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 
 ### H-BRIDGE
 ![](https://sites.google.com/site/arduinoosiliscop/_/rsrc/1456614391890/a3/1/H-B%20TRANS.jpg)
+ H-bridge is an electronic circuit that changes the polarity of voltage applied to load.it allows DC motors to run forward and backward[6]. 
+
 
 
 ### STEPPER MOTOR CONTROLLER

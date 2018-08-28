@@ -167,6 +167,7 @@ Fig.7 H-Bridge
 |Bluetooth Sensors|371|
 |H-Bridge| 300|
 |LCD Display|1300|
+|TOTAL ESTIMATED COST|4286|
 
 
 

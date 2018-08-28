@@ -208,5 +208,5 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
   3. Fig.3 Crafted with hand- https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG- 
       5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
   4. Fig.4 Eggbot-https://c1.staticflickr.com/7/6108/6349985456_118bf59ae6_b.jpg
-  5. https://www.elprocus.com/arduino-basics-and-design/
-  6. https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot-fb5269
+  5. Article on Arduino-https://www.elprocus.com/arduino-basics-and-design/
+  6. Article on H-bridge-https://www.hackster.io/arnabdasbwn/crazy-engineer-s-drawing-robot-arduino-grbl-corexy-drawbot-fb5269

@@ -266,4 +266,4 @@ H-bridge is an electronic circuit that changes the polarity of voltage applied t
   13]  Fig.9 Pen Arm-https://c1.staticflickr.com/7/6206/6122659405_b63f2ceaf9_b.jpg
 
 
-  14]  Fig.10
+  

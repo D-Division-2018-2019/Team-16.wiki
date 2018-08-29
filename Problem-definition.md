@@ -13,10 +13,10 @@
 |2.            |what should be the speed of machine? |      clients objectives                     |                                             
 |3.             | what should machine draw on cylindrical objects?|          |                                           
 |4.               |what is the budget of the robot?|                                       |
-|5.                |what should be the surface bed the machine should work?|      constraints                |
+|5.                |what should be the surface bed the machine should work?| clients constraints                |
 |6.                |what kind of material must be used?|                    |
 |7.                |In what all axes the pen should move?|                               |
-|8.                |How is the machine is commended or instructed?|             functions           |
+|8.                |How is the machine is commended or instructed?| clients functions           |
 |9.                |what kind of drawing is expected?                                          |  |               
 |                  |                                                |                           |
 ###     Obtain the information through basic survey and customers interaction and arrive at requirements.

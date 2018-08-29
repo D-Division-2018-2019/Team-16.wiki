@@ -32,7 +32,7 @@
 
 |sl.no|objectives|
 |------------|--------------------|
-|1.          | |
+|1.          |The speed the machine should be 15 |
 |2.          |the robot should look Attractive                 |
 |3.          |It Desired pattern                    |
 |4.           | Size                   |

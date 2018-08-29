@@ -16,7 +16,7 @@
 |5.                |what should be the surface bed the machine should work?| clients constraints                |
 |6.                |what kind of material must be used?|                    |
 |7.                |In what all axes the pen should move?|                               |
-|8.                |How is the machine is commended or instructed?| clients functions           |
+|8.                |How is the machine is commonded or instructed?| clients functions           |
 |9.                |what kind of drawing is expected?                                          |  |               
 |                  |                                                |                           |
 ###     Obtain the information through basic survey and customers interaction and arrive at requirements.
@@ -32,7 +32,7 @@
 
 |sl.no|objectives|
 |------------|--------------------|
-|1.          |Speed/min
+|1.          | minimum Speed/min |
 |2.          |Attractive                 |
 |3.          | Desired pattern                    |
 |4.           | Size                   |

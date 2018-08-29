@@ -184,8 +184,8 @@ Bluetooth is a standard wire-replacement communications protocol primarily desig
 |USB cables|300|
 |Bluetooth Sensors|371|
 |H-Bridge| 300|
-|LCD Display|1300|
-|TOTAL ESTIMATED COST|4286|
+|LCD Display|249|
+|TOTAL ESTIMATED COST|4535|
 
 
 

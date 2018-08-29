@@ -39,9 +39,8 @@ Startt machine a 3-D painting device.
            
   **ARTISANS AND CRAFTMAN**:
 
-   In early days cylindrical and spherical hollow objects were designed and painted by artisan and craftsman.
-
-![figure.2 Artisans and craftman [2]](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
+   In early days cylindrical and spherical hollow objects were designed and painted by artisan and crafts
+![figure.2 Artisans and craftman [2]](https://encrypted-tbn0.gstatic.com                /images?q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
                                                 
                                    Fig.2 Artists and Craftsmen [4]
 

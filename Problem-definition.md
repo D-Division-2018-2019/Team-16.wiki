@@ -10,7 +10,7 @@
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
 |1.                |What kind of material must be used ?| clients objectives  |                                         
-|2.             |What should machine draw on cylindrical objects?|       |                                           
+|2.             |What should machine draw on cylindrical objects?|           |                                           
 |3.               |What is the budget of the robot?| clients constraints    |
 |4.       |What is the radius of the object?|                 |   
 |5.             |What should be the speed of machine?|                     |

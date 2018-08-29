@@ -41,12 +41,12 @@
 
 
 # Pair wise comparison chart
-|objectives|speed/min|attractive|desired pattern|size|total|
+|Objectives|Speed/min|Attractive|Desired pattern|Size|Total|
 |----------|---------|----------|----------------|----|-----|
-| speed/min|***      |1         |0               |1   |2    |
-|attractive|0        |***       |0               |1   |1
-|desired pattern|1   |1         |***              |1 |  3    |
-|size|0              | 0        |1                |***|  1   |
+|Speed/min|***      |1         |0               |1   |2    |
+|Attractive|0        |***       |0               |1   |1
+|Desired pattern|1   |1         |***              |1 |  3    |
+|Size|0              | 0        |1                |***|  1   |
 
 # Rank of objectives
 * Desired Pattern

@@ -9,14 +9,14 @@
   ### Table 1. Question on clients required objectives, constraints and function
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
-|1.                |what kind of material must be used ?|            |                                            
-|2.             | what should machine draw on cylindrical objects?| clients objectives|         |                                           
-|3.               |what is the budget of the robot?|                                       |
+|1.                |what kind of material must be used ?| clients objectives  |                                            
+|2.             | what should machine draw on cylindrical objects?|       |                                           
+|3.               |what is the budget of the robot?| clients constraints    |
 |4.             |what should be the speed of machine?|                     |
-|5.                |what should be the diameter to be covered in the cylinder?| clients constraints                |
-|6.                |In what all axes the pen should move?|                               |
+|5.                |what should be the diameter to be covered in the cylinder?|                 |
+|6.                |In what all axes the pen should move?| clients functions                 |
 |7.            |what other feature is expected?|           |
-|8.                |How is the machine is commanded or instructed?| clients functions           |
+|8.                |How is the machine is commanded or instructed?|            |
 |9.                |what kind of drawing is expected?              |                          |             
 |                  |                                                |                           |
 ###     Obtain the information through basic survey and customers interaction and arrive at requirements.

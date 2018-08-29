@@ -9,15 +9,16 @@
   ### Table 1. Question on clients required objectives, constraints and function
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
-|1.                |what kind of material must be used ?| clients objectives  |                                            
-|2.             | what should machine draw on cylindrical objects?|       |                                           
-|3.               |what is the budget of the robot?| clients constraints    |
-|4.             |what should be the speed of machine?|                     |
-|5.                |what should be the diameter to be covered in the cylinder?|                 |
-|6.                |In what all axes the pen should move?| clients functions                 |
-|7.            |what other feature is expected?|           |
-|8.                |How is the machine is commanded or instructed?|            |
-|9.                |what kind of drawing is expected?              |                          |             
+|1.                |What kind of material must be used ?| clients objectives  | 
+|2.       |What is the radius of the object?|                 |                                           
+|3.             |What should machine draw on cylindrical objects?|       |                                           
+|4.               |What is the budget of the robot?| clients constraints    |
+|5.             |What should be the speed of machine?|                     |
+|6.                |What should be the diameter to be covered in the cylinder?|                 |
+|7.                |In what all axes the pen should move?| clients functions                 |
+|8.            |What other feature is expected?|           |
+|9.                |How is the machine is commanded or instructed?|            |
+|10.                |What kind of drawing is expected?              |                          |             
 |                  |                                                |                           |
 ###     Obtain the information through basic survey and customers interaction and arrive at requirements.
 
@@ -25,15 +26,15 @@
  |----------------------------------|---------------------|
  | 1. User friendly robot                              |   Digital switches                   |
 |  2. To drive AC source                                |  Adapters                    |
- |3.To hold the robot to surface                                 | rubber cocks/pads                  |
+ |3.To hold the robot to surface                                 | Rubber cocks/pads                  |
 |4. To view the process of printing                                  |  LCD Displays                    |
 
   ### 1.1 Identify clients objectives
 
-|Sl.no|objectives|
+|Sl.no|Objectives|
 |------------|--------------------|
-|1.          | speed/min|
-|2.          |the robot should look Attractive                 |
+|1.          | Speed/min|
+|2.          |The robot should look Attractive                 |
 |3.          |It Desired pattern                    |
 |4.           | Size                   |
 

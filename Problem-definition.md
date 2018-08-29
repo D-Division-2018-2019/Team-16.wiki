@@ -9,15 +9,15 @@
   ### Table 1. Question on clients required objectives, constraints and function
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
-|1.            |what other feature is expected?|                                    |
+|1.                |what kind of material must be used?
 |2.            |what should be the speed of machine? |      clients objectives                     |                                             
 |3.             | what should machine draw on cylindrical objects?|          |                                           
 |4.               |what is the budget of the robot?|                                       |
 |5.                |what should be the diameter to be covered in the cylinder?| clients constraints                |
-|6.                |what kind of material must be used?|
-|7.                |In what all axes the pen should move?|                               |
+|6.                |In what all axes the pen should move?|                               |
+|7.            |what other feature is expected?|           |
 |8.                |How is the machine is commanded or instructed?| clients functions           |
-|9.                |what kind of drawing is expected?                                          |  |               
+|9.                |what kind of drawing is expected?              |                          |               
 |                  |                                                |                           |
 ###     Obtain the information through basic survey and customers interaction and arrive at requirements.
 
@@ -32,7 +32,7 @@
 
 |sl.no|objectives|
 |------------|--------------------|
-|1.          |The speed the machine should be 15 |
+|1.          | speed/min|
 |2.          |the robot should look Attractive                 |
 |3.          |It Desired pattern                    |
 |4.           | Size                   |

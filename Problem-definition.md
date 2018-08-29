@@ -9,15 +9,15 @@
   ### Table 1. Question on clients required objectives, constraints and function
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
-|1.                |what kind of material must be used?
-|2.            |what should be the speed of machine? |      clients objectives                     |                                             
-|3.             | what should machine draw on cylindrical objects?|          |                                           
-|4.               |what is the budget of the robot?|                                       |
+|1.                |what kind of material must be used ?|            |                                            
+|2.             | what should machine draw on cylindrical objects?| clients objectives|         |                                           
+|3.               |what is the budget of the robot?|                                       |
+|4.             |what should be the speed of machine?|                     |
 |5.                |what should be the diameter to be covered in the cylinder?| clients constraints                |
 |6.                |In what all axes the pen should move?|                               |
 |7.            |what other feature is expected?|           |
 |8.                |How is the machine is commanded or instructed?| clients functions           |
-|9.                |what kind of drawing is expected?              |                          |               
+|9.                |what kind of drawing is expected?              |                          |             
 |                  |                                                |                           |
 ###     Obtain the information through basic survey and customers interaction and arrive at requirements.
 
@@ -30,7 +30,7 @@
 
   ### 1.1 Identify clients objectives
 
-|sl.no|objectives|
+|Sl.no|objectives|
 |------------|--------------------|
 |1.          | speed/min|
 |2.          |the robot should look Attractive                 |
@@ -46,11 +46,11 @@
 |desired pattern|1   |1         |***              |1 |  3    |
 |size|0              | 0        |1                |***|  1   |
 
-# Rank of objective
+# Rank of objectives
 * Desired Pattern
-* speed/min
+* Speed/min
 * Attractive
-* size
+* Size
 
 ## Problem definition version 1.1
 *   Styles and patterns are to be created on cylindrical objects like flower vase ,bottle, glass,
@@ -60,7 +60,7 @@ etc.there is a need for a machine which automates the process
  2. Should not exceed more than 4000 INR. 
  3. Should be light weighted.
  4. Ergonomic design oriented.
-## Problem defination version 1.2
+## Problem definition version 1.2
    *  Design a cylindrical drawing robot for industrial usage which should 
       be attractive,Could draw desired pattern and could continously work for 
        3 hours efficiently and the budget must not exceed Rupees 4000 and must 
@@ -71,7 +71,7 @@ etc.there is a need for a machine which automates the process
 2. It should draw all the desired pattern and designs.
 3. The machine should be commanded through bluetooth devices.
 4. It should be Portable
-## Problem defination version 1.3
+## Problem definition version 1.3
 * Design an efficient cylindrical drawing robot for an industry where
   it can be proficiently used for making different Types of patterns
   on cylindrical objects. the robot should be capable of working for 

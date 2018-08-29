@@ -133,8 +133,7 @@ Stepper motors effectively have multiple "toothed" electromagnets arranged aroun
 
 ### ARDUINO
 
-
-![](http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png)
+![](https://cdn.pixabay.com/photo/2017/03/23/12/32/arduino-2168193_960_720.png)
            
                                          Fig.6 Arduino [10]
 
@@ -253,7 +252,7 @@ Bluetooth is a standard wire-replacement communications protocol primarily desig
    [9]  Fig.5 Stepper motor-(https://c1.staticflickr.com/5/4659/40420024942_07b52f3435_b.jpg)
    
   
-   [10]  Fig.6 Arduino- (http://nellocastellano.com/wp-content/uploads/2016/04/Yun_Fritzing1.png) 
+   [10]  Fig.6 Arduino- https://cdn.pixabay.com/photo/2017/03/23/12/32/arduino-2168193_960_720.png 
 
 
    [11]  Article on Arduino- https://www.elprocus.com/arduino-basics-and-design/

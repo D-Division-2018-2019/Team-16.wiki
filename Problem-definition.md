@@ -9,12 +9,13 @@
   ### Table 1. Question on clients required objectives, constraints and function
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
-|1.                |What kind of material must be used ?| clients objectives  | 
-|2.       |What is the radius of the object?|                 |                                           
-|3.             |What should machine draw on cylindrical objects?|       |                                           
-|4.               |What is the budget of the robot?| clients constraints    |
+|1.                |What kind of material must be used ?| clients objectives  |                                         
+|2.             |What should machine draw on cylindrical objects?|       |                                           
+|3.               |What is the budget of the robot?| clients constraints    |
+|4.       |What is the radius of the object?|                 |   
 |5.             |What should be the speed of machine?|                     |
-|6.                |What should be the diameter to be covered in the cylinder?|                 |
+|6.    |What should be the weight of the machine        |        |
+|7.      |How many hours it works continuously 
 |7.                |In what all axes the pen should move?| clients functions                 |
 |8.            |What other feature is expected?|           |
 |9.                |How is the machine is commanded or instructed?|            |

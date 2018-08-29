@@ -12,14 +12,14 @@
 |1.                |What kind of material must be used ?| clients objectives  |                                         
 |2.             |What should machine draw on cylindrical objects?|           |                                           
 |3.               |What is the budget of the robot?| clients constraints    |
-|4.       |What is the radius of the object?|                 |   
+|4.       |What should be the diameter of the cylindrical object?|                 |   
 |5.             |What should be the speed of machine?|                     |
 |6.    |What should be the weight of the machine        |        |
-|7.      |How many hours it works continuously 
-|7.                |In what all axes the pen should move?| clients functions                 |
-|8.            |What other feature is expected?|           |
-|9.                |How is the machine is commanded or instructed?|            |
-|10.                |What kind of drawing is expected?              |                          |             
+|7.      |How many hours it should work continuously?|      | 
+|8.                |In what all axes the pen should move?| clients functions                 |
+|9.            |What other feature is expected?|           |
+|10.                |How is the machine is commanded or instructed?|            |
+|11.                |What kind of drawing is expected?              |                          |             
 |                  |                                                |                           |
 ###     Obtain the information through basic survey and customers interaction and arrive at requirements.
 

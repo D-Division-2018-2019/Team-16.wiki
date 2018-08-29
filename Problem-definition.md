@@ -56,10 +56,10 @@
 *   Styles and patterns are to be created on cylindrical objects like flower vase ,bottle, glass,
 etc.there is a need for a machine which automates the process
 ## 1.3 Identify constraints
- 1. Machine should be Feasible 
- 2. Must be Versatile
- 3. It should be Portable
- 4. Ergonomic design oriented
+ 1. Should be able to work continously for at least  3 hours.
+ 2. Should not exceed more than 4000 INR. 
+ 3. Should be light weighted.
+ 4. Ergonomic design oriented.
 ## Problem defination version 1.2
    *  Design a cylindrical drawing robot for industrial usage which should 
       be attractive,Could draw desired pattern and could continously work for 
@@ -67,11 +67,10 @@ etc.there is a need for a machine which automates the process
        automate all the chores.
 
 ## 1.3 Establish functions
-1. Should be able to work continously for at least  3 hours. 
-2. The robot should be able to move its pen arm in all the axis of cylindrical object.
-3. It should draw all the desired pattern and designs.
-4. The machine should be commanded through bluetooth devices.
-
+1. The robot should be able to move its pen arm in all the axis of cylindrical object.
+2. It should draw all the desired pattern and designs.
+3. The machine should be commanded through bluetooth devices.
+4. It should be Portable
 ## Problem defination version 1.3
 * Design an efficient cylindrical drawing robot for an industry where
   it can be proficiently used for making different Types of patterns

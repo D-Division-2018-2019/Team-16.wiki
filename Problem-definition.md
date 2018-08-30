@@ -34,7 +34,7 @@
 
 |Sl.no|Objectives|
 |------------|--------------------|
-|1.          |              |
+|1.          | User friendly      |
 |2.          |Detachable pen holder          |
 |3.          |Should generate Desired pattern    |
 |4.           |Software controlled design                 |

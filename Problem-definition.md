@@ -34,8 +34,8 @@
 
 |Sl.no|Objectives|
 |------------|--------------------|
-|1.          | User friendly |
-|2.          |  Should generate Desired pattern    |
+|1.          |User friendly |
+|2.          |Should generate Desired pattern    |
 |3.          |it should be controlled wirelessly through bluetooth devices    |
 |4.          |it should be portable.|
 |5.          |Should be economical|
@@ -50,7 +50,7 @@
 
 # Rank of objectives
 * Desired Pattern
-* Speed/min
+* Portable
 * Attractive
 * Size
 

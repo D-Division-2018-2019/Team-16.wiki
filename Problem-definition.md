@@ -34,15 +34,16 @@
 
 |Sl.no|Objectives|
 |------------|--------------------|
-|1.          | User friendly      |
-|2.          |  Should generate Desired pattern        |
+|1.          | User friendly |
+|2.          |  Should generate Desired pattern    |
 |3.          |it should be controlled wirelessly through bluetooth devices    |
-
+|4.          |it should be portable.|
+|5.          |Should be economical|
 
 # Pair wise comparison chart
-|Objectives|Speed/min|Attractive|Desired pattern|Size|Total|
+|Objectives|Portable|Attractive|Desired pattern|Size|Total|
 |----------|---------|----------|----------------|----|-----|
-|Speed/min|***      |1         |0               |1   |2    |
+|Portable|***      |1         |0               |1   |2    |
 |Attractive|0        |***       |0               |1   |1
 |Desired pattern|1   |1         |***              |1 |  3    |
 |Size|0              | 0        |1                |***|  1   |
@@ -59,7 +60,7 @@
  1. It should not exceed more than 4000 INR
  2. The cylindrical object should have  minimum diameter 15cm 
  3. The pattern should be drawn within 15 minutes
- 4.  It should minimum work qfor 3 hours
+ 4.  It should minimum work for 3 hours
 ## Problem definition version 1.2
    *  Design a cylindrical drawing robot for industrial usage which can be controlled wirelessly. The robot should be user friendly which can be operated easily.It should be stable and draw the desired number of drawings and patterns with the short duration of time and it should be shockproof and should be easy to use to code the pattern. Its cost should be less than 4000 INR. It should work for minimum 3 hours.The device should work on a object having diameter of 15cm and robot should be connected through bluetooth devices.
 

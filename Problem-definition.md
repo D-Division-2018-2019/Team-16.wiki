@@ -10,8 +10,9 @@
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
 |1.                |What kind of material must be used ?| clients objectives  |                                         
-|2.             |What should machine draw on cylindrical objects?|           |                                           
-|3.               |What is the budget of the robot?| clients constraints    |
+|2.             |What should machine draw on cylindrical objects?|           |
+|3.           |How should be the robot controlled?|                      |
+|.               |What is the budget of the robot?| clients constraints    |
 |4.       |What should be the diameter of the cylindrical object?|                 |   
 |5.             |What should be the speed of machine?|                     |
 |6.    |What should be the weight of the machine        |        |
@@ -35,9 +36,9 @@
 |Sl.no|Objectives|
 |------------|--------------------|
 |1.          |User friendly|
-|2.          |            |
+|2.          |Detachable pen holder          |
 |3.          |Should generate Desired pattern    |
-|4.           |                   |
+|4.           |Software controlled design                 |
 
 
 # Pair wise comparison chart

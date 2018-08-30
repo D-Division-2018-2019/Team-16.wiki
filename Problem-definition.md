@@ -12,9 +12,9 @@
 |1.                |What kind of material must be used ?| clients objectives  |                                         
 |2.             |What should machine draw on cylindrical objects?|           |
 |3.           |How should be the robot controlled?|                      |
-|.               |What is the budget of the robot?| clients constraints    |
-|4.       |What should be the diameter of the cylindrical object?|                 |   
-|5.             |What should be the speed of machine?|                   
+|4.               |What is the budget of the robot?| clients constraints    |
+|5.       |What should be the diameter of the cylindrical object?|                 |   
+|6.             |What should be the speed of machine?|                   
 |7.      |How many hours it should work continuously?|      | 
 |8.                |In what all axes the pen should move?| clients functions                 |
 |9.            |What other feature is expected?|           |
@@ -34,7 +34,7 @@
 
 |Sl.no|Objectives|
 |------------|--------------------|
-|1.          |User friendly|
+|1.          |              |
 |2.          |Detachable pen holder          |
 |3.          |Should generate Desired pattern    |
 |4.           |Software controlled design                 |
@@ -60,14 +60,14 @@
  1. It should not exceed more than 4000 INR
  2. The cylindrical object should have  minimum diameter 15cm 
  3. The pattern should be drawn within 15 minutes
- 4.  It should minimum work for 3 hours
+ 4.  It should minimum work qfor 3 hours
 ## Problem definition version 1.2
    *  Design a cylindrical drawing robot for industrial usage which can be controlled wirelessly. The robot should be user friendly which can be operated easily.It should be stable and draw the desired number of drawings and patterns with the short duration of time and it should be shockproof and should be easy to use to code the pattern. Its cost should be less than 4000 INR. It should work for minimum 3 hours.The device should work on a object having diameter of 15cm and robot should be connected through bluetooth devices.
 
 ## 1.3 Establish functions
 1. The robot should be able to move its pen arm in all the axis of cylindrical object.
 2. It should draw all the desired pattern and designs.
-3. 
+3. It should be controlled by wireless devices.
 4. 
 ## Problem definition version 1.3
 * Design an efficient cylindrical drawing robot for an industry where

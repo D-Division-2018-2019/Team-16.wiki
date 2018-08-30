@@ -14,8 +14,7 @@
 |3.           |How should be the robot controlled?|                      |
 |.               |What is the budget of the robot?| clients constraints    |
 |4.       |What should be the diameter of the cylindrical object?|                 |   
-|5.             |What should be the speed of machine?|                     |
-|6.    |What should be the weight of the machine        |        |
+|5.             |What should be the speed of machine?|                   
 |7.      |How many hours it should work continuously?|      | 
 |8.                |In what all axes the pen should move?| clients functions                 |
 |9.            |What other feature is expected?|           |
@@ -58,8 +57,8 @@
 ## Problem definition version 1.1
 * Make a cylindrical drawing robot,which can draw all the type of patterns and that can be controlled wirelessly .It should be user friendly.The robot should be stable during printing the patterns on cylindrical objects such as vase,glass, bottels etc.It should be shockproof and should be connected wirelessly to the devices.
 ## 1.3 Identify constraints
- 1. Should be able to work continously for at least  3 hours.
- 2. Should not exceed more than 4000 INR. 
+ 1. It should not exceed more than 4000 INR
+ 2. The cylindrical object should have  minimum diameter 15cm 
  3. Should be light weighted.
  4. Ergonomic design oriented.
 ## Problem definition version 1.2
@@ -68,8 +67,8 @@
 ## 1.3 Establish functions
 1. The robot should be able to move its pen arm in all the axis of cylindrical object.
 2. It should draw all the desired pattern and designs.
-3. The machine should be commanded through bluetooth devices.
-4. It should be Portable
+3. The pattern should be drawn within 15 minutes
+4. It should minimum work for 3 hours
 ## Problem definition version 1.3
 * Design an efficient cylindrical drawing robot for an industry where
   it can be proficiently used for making different Types of patterns

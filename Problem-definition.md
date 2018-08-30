@@ -68,7 +68,7 @@
 1. The robot should be able to move its pen arm in all the axis of cylindrical object.
 2. It should draw all the desired pattern and designs.
 3. It should be controlled by wireless devices.
-4. 
+4. It should sense the paper.
 ## Problem definition version 1.3
 * Design an efficient cylindrical drawing robot for an industry where
   it can be proficiently used for making different Types of patterns

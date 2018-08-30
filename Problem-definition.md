@@ -35,9 +35,8 @@
 |Sl.no|Objectives|
 |------------|--------------------|
 |1.          | User friendly      |
-|2.          |Detachable pen holder          |
-|3.          |Should generate Desired pattern    |
-|4.           |Software controlled design                 |
+|2.          |  Should generate Desired pattern        |
+|3.          |it should be controlled wirelessly through bluetooth devices    |
 
 
 # Pair wise comparison chart

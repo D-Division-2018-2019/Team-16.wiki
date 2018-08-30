@@ -34,10 +34,10 @@
 
 |Sl.no|Objectives|
 |------------|--------------------|
-|1.          | Speed/min|
-|2.          |The robot should look Attractive                 |
-|3.          |It Desired pattern                    |
-|4.           | Size                   |
+|1.          |User friendly|
+|2.          |            |
+|3.          |Should generate Desired pattern    |
+|4.           |                   |
 
 
 # Pair wise comparison chart

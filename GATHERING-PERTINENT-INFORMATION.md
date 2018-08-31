@@ -1,6 +1,6 @@
 # **INTRODUCTION:**
 
- Cylindrical drawing robot is one of the feather in a cap of Automation and Robotics World. In today's modern world there is a need for alternate and more efficient devices to all the works and labours. So we are on a project to build an automated machine which prints, paints and gives texturing on cylindrical objects such as bottles, cup, flower vase, cylindrical mud pots etc.,
+ Cylindrical drawing robot is one of the feather in a cap of Automation and Robotics World. In today's modern world there is a need for alternate and more efficient devices to all the works and labours. So we are on a project to build an automated machine which prints, paints and gives texturing on cylindrical objects such as bottles, cup, flower vase, cylindrical mud pots etc.
  
 # **EXISTING SOLUTIONS OF THE PROBLEM:**
 
@@ -32,8 +32,7 @@ Startt machine a 3-D painting device.
 5. 3D print.
 6. Print bed[2].
 
-
-![](https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg)
+   ![](https://upload.wikimedia.org/wikipedia/commons/7/75/Airwolf_3d_Printer.jpg)
 
                                         Fig.1 STARTT Machine [3]                     
            
@@ -177,15 +176,15 @@ Bluetooth is a standard wire-replacement communications protocol primarily desig
 |_________Components_________|_Price(in INR)_|
 |----------------------------|---------------|
 |Stepper Motor|700|
-|Arduino|590|
-|Pen arm|950|
-|Stepper  motor controller|875|
+|Arduino|600|
+|Pen arm|250|
+|Stepper  motor controller|500|
 |Wires|200|
 |USB cables|300|
-|Bluetooth Sensors|371|
+|Bluetooth Sensors|400|
 |H-Bridge| 300|
-|LCD Display|249|
-|TOTAL ESTIMATED COST|4535|
+|LCD Display|150|
+|TOTAL ESTIMATED COST|3400|
 
 
 
@@ -193,17 +192,17 @@ Bluetooth is a standard wire-replacement communications protocol primarily desig
 
 # **Advantages:**
  
-  1.The cylindrical drawing robot is as easy to use, compact robot that can draw on cylindrical shaped objects.
+  [1].The cylindrical drawing robot is as easy to use, compact robot that can draw on cylindrical shaped objects.
   
-  2.industrial chores are made easy by this robot.
+  [2].industrial chores are made easy by this robot.
  
-  3.workers count can be cuttdown.
+  [3].workers count can be cuttdown.
  
-  4.The designs to be painted/sketched can be done more precisely.
+  [4].The designs to be painted/sketched can be done more precisely.
 
-  5.Different varieties of sketches can be printed easily.
+  [5].Different varieties of sketches can be printed easily.
  
-  6.Less consumption of time.
+  [6].Less consumption of time.
 
   
 

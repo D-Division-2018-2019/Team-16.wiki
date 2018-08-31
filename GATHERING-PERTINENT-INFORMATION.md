@@ -39,7 +39,7 @@ Startt machine a 3-D painting device.
   **ARTISANS AND CRAFTMAN**:
 
    In early days cylindrical and spherical hollow objects were designed and painted by artisan and crafts
-![figure.2 Artisans and craftman [2]](https://encrypted-tbn0.gstatic.com                /images?q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
+![figure.2 Artisans and craftman [2]](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqFwSf0FDrz5bI2vItr0hZ3aMjfB34FdlGHQyN_jcSzwIF19SD)
                                                 
                                    Fig.2 Artists and Craftsmen [4]
 
@@ -50,11 +50,10 @@ Startt machine a 3-D painting device.
    web sources such as youtube, social media and many science and technology related websites such as 
    instructable.com, forum.adafruit.com etc.,
    This information wasn't just enough for making an feasible and efficient machine which we were on search,hence we 
-   visited 
-   some industries(large and small scale) near Hubli-dharwad and belgaum
-   and central village pottery industry(CVIP),khanapur(belgaum).
+   visited some industries(large and small scale) near Hubli-dharwad and belgaum and central village pottery 
+   industry(CVIP),khanapur(belgaum).
 
-![figure.3 Sources of cylindrical drawing robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG-5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
+ ![figure.3 Sources of cylindrical drawing robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ap12C_RG-5MnUJN2TshpgJpFd840sNGRtYGTVtnx1jw6zl4a)
                                                           
                                            Fig.3 Hand crafted [5]
 

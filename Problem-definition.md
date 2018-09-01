@@ -9,7 +9,7 @@
   ### Table 1. Question on clients required objectives, constraints and function
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
-|1.                |What kind of material must be used ?| clients objectives  |                                         
+|1.                |can a comman person use it ?| clients objectives  |                                         
 |2.             |What should machine draw on cylindrical objects?|           |
 |3.           |How should be the robot controlled?|                      |
 |4.               |What is the budget of the robot?| clients constraints    |

@@ -13,7 +13,7 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 
 
 
-## MORPHOLOGICAL CHART
+
                                    Table.3 Morphological Chart 
 |Function|Mean1|Mean2|Mean3|Mean4|
 |--------|-----|----|-----|-----|

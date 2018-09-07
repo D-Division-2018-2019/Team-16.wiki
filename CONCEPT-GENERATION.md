@@ -75,9 +75,15 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |Placing the pen|Holding pen|
 |Removing the pen|Unholding of pen|
 
+4.**Sending the pattern**:
+
+|User|Machine|
+|----|-------|
+|Selecting the pattern|Ask for the pattern|
+|Sending the pattern|Accepts the pattern|
 
 
-                                         Fig.1 Use Case Diagram
+                                       Fig.1 Use Case Diagram
 ![](https://user-images.githubusercontent.com/42598655/45223728-a9b83500-b2d5-11e8-8182-687bf81f3a16.png)
 
 

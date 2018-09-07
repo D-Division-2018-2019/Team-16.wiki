@@ -1,6 +1,8 @@
 ## **Problem definition:**
-
-  
+      Design an efficient cylindrical drawing robot for an industry where
+  it can be proficiently used for making different Types of patterns
+  on cylindrical objects It should be easy to use and draw patterns within minimum amount of time .The robot should be capable of working for 3 hours automating all the works and the budget must not exceed rupees
+  4000. The robot must be commanded and instructed through bluetooth devices.It should draw on on the cylindrical objects having diameter 15cm. It should work wirelessly and efficiently.
                       
                       Table.2 Inputs and outputs of the system
 
@@ -40,7 +42,7 @@
 
 
                            
-                    Table.3 Morphological Chart 
+                     Table.3 Morphological Chart 
 
 |Function|Mean1|Mean2|Mean3|Mean4|
 |--------|-----|----|-----|-----|

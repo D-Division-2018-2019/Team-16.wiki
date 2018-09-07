@@ -16,10 +16,10 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 
 |input |out put|
 |------|-------|
-|data  |      |
-|energy |     |
-|       |         |
-
+|Cylindrical object |      |
+|Pen |     |
+|  Connecting to AC source   |         |
+|Coding|        |
 
 
 

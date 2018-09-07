@@ -11,7 +11,9 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 |  Connecting to AC source   |         |
 |Coding| Pattern    |
 
-**# Functions of the system**
+
+
+## Functions of the system
 
 1.Accepts power.
 
@@ -21,7 +23,12 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 
 4.Accepts the pattern.
 
-    
+## **Actions performed by the user*
+|Function 1|Function 2|Function 3|Function 4|
+|----------|----------|----------|----------|
+|switching on/off|Loading cylinder|Loading pen|Sending pattern|
+|connecting to adaptor|Place cylindrical object|keep the pen in the pen arm|selecting the pattern|
+|    |  |select the pen colour| |    
 
 
 

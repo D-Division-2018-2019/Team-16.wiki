@@ -55,9 +55,14 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 ## 
 
 # Interaction between user and the machine:
+1.**Switching on/off**:
 
 |User|Machine|
 |----|-------|
+|Switching on|Accepts power|
+|            |Machine positioning to zero|
+|            |Drum positioning to zero|
+|           |Indication|
 
 
 

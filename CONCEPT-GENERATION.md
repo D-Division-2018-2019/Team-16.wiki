@@ -13,15 +13,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |Pen |   |
 |  Connecting to AC source   |         |
 |Coding| Pattern    |
-
-                                            
-                                   Fig. Black Box
-![](https://user-images.githubusercontent.com/42598655/45230145-9d3bd880-b2e5-11e8-998a-a132dc06e77c.png)
-
                                         
-
-
-
 ## Functions of the system
 
 1.Accepts power.
@@ -38,21 +30,6 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |1.switching on/off|2.Loading cylinder|3.Loading pen|4.Sending pattern|
 |connecting to adaptor|Place cylindrical object|keep the pen in the pen arm|selecting the pattern|
 |    |  |select the pen colour| | 
-# Glass Box    
-                                  Fig.3 Glass box
- ![](https://user-images.githubusercontent.com/42598655/45234428-4f2dd180-b2f3-11e8-8a99-690879bf967b.png)
-
-
-                           
-                     Table.3 Morphological Chart 
-
-|Function|Mean 1|Mean 2|Mean 3|Mean 4|
-|--------|-----|----|-----|-----|
-|Switches|digital|analog|gester sensor|bio-metric sensor|
-|pattern selection|Joystick/Remote control|voice command|Wireless,bluetooth|Manually|
-|Output signal|LED'S|buzzer|LCD screen display|audio signal|
-|Drawing|Pens|Pencils|Lazer|Paint Brush|
-
 
 ## 
 
@@ -86,7 +63,24 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |----|-------|
 |Selecting the pattern|Ask for the pattern|
 |Sending the pattern|Accepts the pattern|
+# Black Box
+                                      Fig. Black Box
+![](https://user-images.githubusercontent.com/42598655/45230145-9d3bd880-b2e5-11e8-998a-a132dc06e77c.png)
 
+
+# Glass Box
+                                       Fig.3 Glass box
+ ![](https://user-images.githubusercontent.com/42598655/45234428-4f2dd180-b2f3-11e8-8a99-690879bf967b.png)
+
+   
+                                       Table.3 Morphological Chart 
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|-----|----|-----|-----|
+|Switches|digital|analog|gester sensor|bio-metric sensor|
+|pattern selection|Joystick/Remote control|voice command|Wireless,bluetooth|Manually|
+|Output signal|LED'S|buzzer|LCD screen display|audio signal|
+|Drawing|Pens|Pencils|Lazer|Paint Brush|
 
                                        
 

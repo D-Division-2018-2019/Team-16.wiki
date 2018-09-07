@@ -33,9 +33,10 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |----------|----------|----------|----------|
 |1.switching on/off|2.Loading cylinder|3.Loading pen|4.Sending pattern|
 |connecting to adaptor|Place cylindrical object|keep the pen in the pen arm|selecting the pattern|
-|    |  |select the pen colour| |    
-
-
+|    |  |select the pen colour| | 
+# Glass Box    
+                                  Fig.3 Glass box
+ ![](https://user-images.githubusercontent.com/42598655/45234428-4f2dd180-b2f3-11e8-8a99-690879bf967b.png)
 
 
                            

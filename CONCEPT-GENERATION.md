@@ -31,7 +31,7 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 
 4.Accepts the pattern.
 
-## **Actions performed by the user*
+## *Actions performed by the user*
 |Function 1|Function 2|Function 3|Function 4|
 |----------|----------|----------|----------|
 |switching on/off|Loading cylinder|Loading pen|Sending pattern|

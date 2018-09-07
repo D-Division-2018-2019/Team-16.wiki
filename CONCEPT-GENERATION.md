@@ -12,7 +12,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 
                                             
                                    Fig. Black Box
-![](https://user-images.githubusercontent.com/42598655/45226371-48e02b00-b2dc-11e8-8423-df339a22d5f9.png)
+![](https://user-images.githubusercontent.com/42598655/45230145-9d3bd880-b2e5-11e8-998a-a132dc06e77c.png)
 
                                         
 

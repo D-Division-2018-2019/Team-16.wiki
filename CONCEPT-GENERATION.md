@@ -6,7 +6,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |input |output|
 |------|-------|
 |Cylindrical object |Designed cylindrical object     |
-|Pen |     |
+|Pen |Pen     |
 |  Connecting to AC source   |         |
 |Coding| Pattern    |
 
@@ -45,7 +45,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |--------|-----|----|-----|-----|
 |Switches|digital|analog|gester sensor|bio-metric sensor|
 |pattern selection|Joystick|Remote control|Wireless,bluetooth|Manually|
-|Output signal|LED'S|buzzer|LED screen display|audio signal|
+|Output signal|LED'S|buzzer|LCD screen display|audio signal|
 |Drawing|Pens|Pencils|Lazer|Paint Brush|
 
 
@@ -60,6 +60,13 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |            |Machine positioning to zero|
 |            |Drum positioning to zero|
 |           |Indication|
+ 
+2.**Loading cylindrical object**:
+
+|User|Machine|
+|----|-------|
+|placing the cylindrical object.|Holding of the object|
+|Changing of the object|Unholding of the object|
 
 
 

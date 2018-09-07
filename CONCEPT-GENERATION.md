@@ -14,7 +14,7 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 |Coding| Pattern    |
 
                                             
-                                                      Fig. Black Box
+                                   Fig. Black Box
 ![](https://user-images.githubusercontent.com/42598655/45226371-48e02b00-b2dc-11e8-8423-df339a22d5f9.png)
 
                                         

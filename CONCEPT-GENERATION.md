@@ -28,7 +28,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 
 4.Accepts the pattern.
 
-## *Actions performed by the user*
+## Actions performed by the user
 |Function 1|Function 2|Function 3|Function 4|
 |----------|----------|----------|----------|
 |1.switching on/off|2.Loading cylinder|3.Loading pen|4.Sending pattern|

@@ -56,7 +56,8 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 
 # Interaction between user and the machine:
 
-|
+|User|Machine|
+|----|-------|
 
 
 

@@ -16,9 +16,9 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 
 |input |out put|
 |------|-------|
-|       |      |
-|      |     |
-|            |         |
+|data  |      |
+|energy |     |
+|       |         |
 
 
 

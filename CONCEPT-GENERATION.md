@@ -37,9 +37,11 @@ It must be instructed through bluetooth devices,it should draw on the cylindrica
 |Function|Mean1|Mean2|Mean3|Mean4|
 |--------|-----|----|-----|-----|
 |Switches|digital|analog|gester sensor|bio-metric sensor|
-|Connection|joystick|remote control|bluetooth controling|manually|
+|pattern selection|Joystick|Remote control|Wireless bluetooth|Manually|
 |Output signal|LED'S|buzzer|LED screen display|audio signal|
-|Surface mobility|rubber|looking wheels|plastic bushes|            | 
+|Drawing|Pens|Pencils|Lazer|Brush|
+
+
 ## 
 
 

@@ -9,7 +9,7 @@
   ### Table 1. Question on clients required objectives, constraints and function
 |____Sl.No____|______Questions such as______|______This Question helps the Designer_______|
 |-------------|-----------------------------|---------------------------------------------|
-|1.                |can a comman person use it ?| clients objectives  |                                         
+|1.                |Can a common person use it ?| clients objectives  |                                         
 |2.             |What should machine draw on cylindrical objects?|           |
 |3.           |How should be the robot controlled?|                      |
 |4.               |What is the budget of the robot?| clients constraints    |
@@ -72,7 +72,7 @@
 ## Problem definition version 1.3
 * Design an efficient cylindrical drawing robot for an industry where
   it can be proficiently used for making different Types of patterns
-  on cylindrical objects It should be easy to use and draw desired number of patterns within minimum amount of time .The robot should be capable of working for 3 hours automating all the works and the budget must not exceed rupees
+  on cylindrical objects It should be easy to use and draw patterns within minimum amount of time .The robot should be capable of working for 3 hours automating all the works and the budget must not exceed rupees
   4000. The robot must be commanded and instructed through bluetooth devices.It should draw on on the cylindrical objects having diameter 15cm. It should work wirelessly and efficiently.
 
 

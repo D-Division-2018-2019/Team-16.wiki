@@ -41,12 +41,12 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
                            
                      Table.3 Morphological Chart 
 
-|Function|Mean1|Mean2|Mean3|Mean4|
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|-----|----|-----|-----|
 |Switches|digital|analog|gester sensor|bio-metric sensor|
-|pattern selection|Joystick|Remote control|Wireless bluetooth|Manually|
+|pattern selection|Joystick|Remote control|Wireless,bluetooth|Manually|
 |Output signal|LED'S|buzzer|LCD screen display|audio signal|
-|Drawing|Pens|Pencils|Lazer|Brush|
+|Drawing|Pens|Pencils|Lazer|Paint Brush|
 
 
 ## 

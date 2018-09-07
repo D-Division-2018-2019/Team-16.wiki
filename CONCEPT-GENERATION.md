@@ -68,6 +68,13 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |placing the cylindrical object.|Holding of the object|
 |Changing of the object|Unholding of the object|
 
+3.**Loading of the pen**:
+
+|User|Machine|
+|----|-------|
+|Placing the pen|Holding pen|
+|Removing the pen|Unholding of pen|
+
 
 
                                          Fig.1 Use Case Diagram

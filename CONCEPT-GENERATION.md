@@ -81,6 +81,8 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |pattern selection|Joystick/Remote control|voice command|Wireless,bluetooth|Manually|
 |Output signal|LED'S|buzzer|LCD screen display|audio signal|
 |Drawing|Pens|Pencils|Lazer|Paint Brush|
+## 
+
 
                                        
 

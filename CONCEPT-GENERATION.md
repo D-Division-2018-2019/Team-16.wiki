@@ -72,6 +72,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
                                        Fig.3 Glass box
  ![](https://user-images.githubusercontent.com/42598655/45234428-4f2dd180-b2f3-11e8-8a99-690879bf967b.png)
 # 
+ 
 
    
                                        Table.3 Morphological Chart 
@@ -83,9 +84,10 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |Output signal|LED'S|buzzer|LCD screen display|audio signal|
 |Drawing|Pens|Pencils|Lazer|Paint Brush|
                                        
+## Concept Design 1
+  ![](https://user-images.githubusercontent.com/42574031/45250010-e3c21f00-b347-11e8-99f9-93354c4a96f8.png)
 
-
-
+                                     Fig.4 concept design                      
 
 
 

@@ -94,6 +94,3 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 
 2.Object is placed horizantally.                    
 
-
-  ![](https://github.com/D-Division-2018-2019/Team-16/issues/5#issue-358262635)
-

@@ -82,6 +82,8 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |Signal Receiving|Joystick/Remote control|voice command|Wireless,bluetooth|Manually|
 |Output signal|LED'S|buzzer|LCD screen display|audio signal|
 |Drawing|Pens|Pencils|Lazer|Paint Brush|
+|Controlling unit|Cell phone|Laptop|Tablets/PC|Gesture control|
+|Sensing|IR sensor|Gesture sensors|||
                                        
 ## Concept Design 1
   ![](https://user-images.githubusercontent.com/42574031/45250010-e3c21f00-b347-11e8-99f9-93354c4a96f8.png)

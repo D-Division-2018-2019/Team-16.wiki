@@ -3,8 +3,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 ## Use Case
                                                    
                                     Fig.1 Use Case Diagram  
-![](https://user-images.githubusercontent.com/42598655/45251775-8212ac80-b369-11e8-86fb-84de1f64677d.png)                                 
-  Table.2 Inputs and outputs of the system
+![](https://user-images.githubusercontent.com/42598655/45256807-646d3380-b3b9-11e8-8722-3cd9e1a7e593.png)
                                
 |input |output|
 |------|-------|

@@ -75,14 +75,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
    
                                        Table.3 Morphological Chart 
 
-|Function|Mean 1|Mean 2|Mean 3|Mean 4|
-|--------|------|------|-----|-----|
-|Movment|2 Bar linkage|Vertical cylindrical robot|SCARA|Yaskawa|
-|Signal Receiving|Joystick/Remote control|voice command|Wireless,bluetooth|Manually|
-|Output signal|LED'S|buzzer|LCD screen display|audio signal|
-|Drawing|Pens|Pencils|Lazer|Paint Brush|
-|Controlling unit|Cell phone|Laptop|Tablets/PC|Gesture control|
-|Sensing|IR sensor|Gesture sensors|||
+![](https://github.com/D-Division-2018-2019/Team-16/issues/6#issue-358372396)
                                        
 ## Concept Design 1
  

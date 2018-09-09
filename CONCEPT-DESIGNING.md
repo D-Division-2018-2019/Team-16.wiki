@@ -28,10 +28,13 @@
 ## PUGH Chart:
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
-|Portable|        | | | |
-|Desired Pattern| |  | | |
-|Attractive| | |||
-|Size| ||||
+|Safety|        | | | |
+|Easy to use| |  | | |
+|Use of standard parts| | |||
+|Cost| ||||
+|Portability||||
+|Attractive||||
+|size||||
 |+Score|||||
 |_Score|||||
 |Total|||||
@@ -40,19 +43,31 @@
 
 |Design idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Portable|||
-||Desired Pattern|||
+|1|Safety|||
+||Easy to use|||
+||Use of standard parts|||
+||Cost|||
+||Portability|||
 ||Attractive|||
-||Size|||
-|2|Portable|||
-||Desired pattern|||
+||size|||
+|2|Safety|||
+||Easy to use|||
+||Use of standard parts|||
+||Cost|||
+||Portability|||
 ||Attractive|||
-||Size|||
-|3|Portable|||
-||Desired pattern|||
+||size|||
+|3|Safety|||
+||Easy to use|||
+||Use of standard parts|||
+||Cost|||
+||Portability|||
 ||Attractive|||
-||Size|||
-|4|Portable|||
-||Desired pattern|||
-||Attractive|||
-||Size|||
+||size|||
+|4|Safety|||
+||Easy to use|||
+||Use of standard parts|||
+||Cost|||
+||Portability|||
+||Attractiv|||  
+||size|||

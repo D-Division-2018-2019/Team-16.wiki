@@ -1,17 +1,17 @@
 # Identified and Prioritized Objectives 
-1.safety
+1.Safety
 
 2.Easy to use
 
-3.use of standard parts
+3.Use of standard parts
 
-4.cost
+4.Cost
 
-5.portable
+5.Portable
 
-6.attractive
+6.Attractive
 
-7.size
+7.Size
 
 # Weightage Table
 

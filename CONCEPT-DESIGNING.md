@@ -1,21 +1,29 @@
 # Identified and Prioritized Objectives 
+1.safety
 
-1.Portable.
+2.Easy to use
 
-2.Desired Pattern.
+3.use of standard parts
 
-3.Attractive.
+4.cost
 
-4.Size.
+5.portable
+
+6.attractive
+
+7.size
 
 # Weightage Table
 
 |SI.No|Objectives|Weightage|
 |-----|----------|---------|
-|1|Portable| |
-|2|Desired pattern|9  |
-|3|Attractive||
-|4|Size||
+|1.|Safety|9|
+|2.|Easy to use|8|
+|3.|Use of standard parts|7|
+|4.|Portable|6 |
+|5.|Cost|5|
+|6.|Attractive|4|
+|7.|Size|3|
 
 ## PUGH Chart:
 |Objectives|Design 1|Design 2|Design 3|Design 4|

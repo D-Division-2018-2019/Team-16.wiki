@@ -15,3 +15,21 @@
 |4|Size||
 
 ## PUGH Chart:
+|Objectives|Design 1|Design 2|Design 3|Design 4|
+|----------|--------|--------|--------|--------|
+|Portable|        | | | |
+|Desired Pattern| |  | | |
+|Attractive| | |||
+|Size| ||||
+|+Score|||||
+|_Score|||||
+|Total|||||
+
+**The best concept selected is:**
+
+|Design idea No.|Objective|Score Given|Justification|
+|1|Portable|||
+||Desired Pattern|||
+||Attractive|||
+||Size|||
+|2|

@@ -28,6 +28,7 @@
 **The best concept selected is:**
 
 |Design idea No.|Objective|Score Given|Justification|
+|---------------|---------|-----------|-------------|
 |1|Portable|||
 ||Desired Pattern|||
 ||Attractive|||

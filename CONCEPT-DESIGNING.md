@@ -36,7 +36,7 @@
 |Attractive||||
 |size||||
 |+Score|||||
-|_Score|||||
+|-Score|||||
 |Total|||||
 
 # The best concept selected is:

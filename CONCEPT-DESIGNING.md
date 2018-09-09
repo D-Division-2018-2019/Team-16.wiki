@@ -35,9 +35,9 @@
 |Portability||||
 |Attractive||||
 |size||||
-|+ Score|||||
-|- Score|||||
-|Total|||||
+|**+ Score**|||||
+|**- Score**|||||
+|**Total**|||||
 
 # The best concept selected is:
 

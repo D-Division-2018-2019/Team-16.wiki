@@ -73,9 +73,9 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
  
 
    
-                                       Table.3 Morphological Chart 
+                                     Table.3 Morphological Chart 
 ![](![image](https://user-images.githubusercontent.com/42598655/45264218-d0ea4000-b456-11e8-970b-32d092922747.png)
-)
+
 
 
                                        

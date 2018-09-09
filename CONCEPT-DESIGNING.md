@@ -8,7 +8,7 @@
 
 4.Size.
 
-**Weightage Table**
+# Weightage Table
 
 |SI.No|Objectives|Weightage|
 |-----|----------|---------|
@@ -28,7 +28,7 @@
 |_Score|||||
 |Total|||||
 
-**The best concept selected is:**
+# The best concept selected is:
 
 |Design idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|

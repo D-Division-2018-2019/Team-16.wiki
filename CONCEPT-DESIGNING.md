@@ -1,8 +1,11 @@
 # Identified and Prioritized Objectives 
 
 1.Portable.
+
 2.Desired Pattern.
+
 3.Attractive.
+
 4.Size.
 
 **Weightage Table**
@@ -33,4 +36,15 @@
 ||Desired Pattern|||
 ||Attractive|||
 ||Size|||
-|2|
+|2|Portable|||
+||Desired pattern|||
+||Attractive|||
+||Size|||
+|3|Portable|||
+||Desired pattern|||
+||Attractive|||
+||Size|||
+|4|Portable|||
+||Desired pattern|||
+||Attractive|||
+||Size|||

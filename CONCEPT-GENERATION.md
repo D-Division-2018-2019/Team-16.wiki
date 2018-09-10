@@ -68,7 +68,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 
 # Glass Box
                                        Fig.3 Glass box
-![](https://github.com/D-Division-2018-2019/Team-16/issues/3#issuecomment-419779810)
+![](https://github.com/D-Division-2018-2019/Team-16/issues/3#issue-358153778)
 # 
  
 

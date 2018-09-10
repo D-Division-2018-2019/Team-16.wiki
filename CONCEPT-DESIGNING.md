@@ -17,12 +17,12 @@
 
 |SI.No|Objectives|Weightage|
 |-----|----------|---------|
-|1.|Safety|9|
-|2.|Easy to use|8|
+|1.|Safety|8|
+|2.|Easy to use|6|
 |3.|Use of standard parts|7|
-|4.|Portable|6 |
+|4.|Portable|4 |
 |5.|Cost|5|
-|6.|Attractive|4|
+|6.|Attractive|2|
 |7.|Size|3|
 
 ## PUGH Chart:

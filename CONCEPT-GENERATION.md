@@ -88,7 +88,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 * Rubber bush
 
 # Design idea 2:
-* Bluetooth
+* Automatic Frequency controller device
 * Pen
 * Buzzer
 * Rasperry pi

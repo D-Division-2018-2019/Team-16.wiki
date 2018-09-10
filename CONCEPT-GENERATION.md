@@ -126,8 +126,8 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 
 ![ee robot](https://user-images.githubusercontent.com/42495566/45287024-21d05780-b49c-11e8-8dd3-bd5179ed214d.PNG)
 
- 
-
+##  Concept Design 2
+![](https://user-images.githubusercontent.com/42598655/45309987-b42b3680-b542-11e8-982e-217dc7fbf2e6.png)
 
                                       
 

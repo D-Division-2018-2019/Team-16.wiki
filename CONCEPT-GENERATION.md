@@ -91,8 +91,8 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 * Bluetooth
 * Pen
 * Buzzer
-* Resperry pi
-* Obstacle pi
+* Rasperry pi
+* Obstacle sensor
 * Cell phone
 * Servo motor
 * Screw holder

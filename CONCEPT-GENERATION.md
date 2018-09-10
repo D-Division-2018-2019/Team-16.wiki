@@ -32,30 +32,39 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 ## 
 
 # Interaction between user and the machine:
-1.**Switching on/off**:
+1.**Switching on**:
 
 |User|Machine|
 |----|-------|
 |Switching on|Accepts power|
-|            |Machine positioning to zero|
+|            |Display to start|
+|            |Start the stepper motor|
+|            |Pen arm position becomes zero| 
 |            |Drum positioning to zero|
-|           |Indication|
- 
-2.**Loading cylindrical object**:
+|           |Display ready to draw|
+
+2.**Switch off**:
+
+|User|Machine|
+|-----|----|
+|Switch off|Accept the information|
+|          |Display to off| 
+
+3.**Loading cylindrical object**:
 
 |User|Machine|
 |----|-------|
-|placing the cylindrical object.|Sensing the object|
+|Placing the cylindrical object.|Sensing the object|
 |Changing of the object|---|
 
-3.**Loading of the pen**:
+4.**Loading of the pen**:
 
 |User|Machine|
 |----|-------|
 |Placing the pen|Holding pen|
 |Removing the pen|Unholding of pen|
 
-4.**Sending the pattern**:
+5.**Sending the pattern**:
 
 |User|Machine|
 |----|-------|
@@ -77,7 +86,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 ![image](https://user-images.githubusercontent.com/42574031/45305855-d4ee8e80-b538-11e8-8b58-aceb55d61013.png)
 
 ## Legend
-###  Design idea 1:
+# Design idea 1:
 * Bluetooth
 * Pen
 * LED'S
@@ -87,7 +96,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 * Stepper motor
 * Rubber bush
 
-###  Design idea 2:
+# Design idea 2:
 * Automatic Frequency controller device
 * Pen
 * Buzzer
@@ -97,7 +106,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 * Servo motor
 * Screw holder
 
-###  Design idea 3:
+# Design idea 3:
 * Wi-fi 
 * Engraving pen
 * Audio message 
@@ -107,7 +116,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 * Linear motor
 * Screw holder
 
-###  Design idea 4:
+# Design idea 4:
 * Cable 
 * Pen 
 * LCD display 
@@ -129,5 +138,5 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 ##  Concept Design 2
 ![](https://user-images.githubusercontent.com/42598655/45309987-b42b3680-b542-11e8-982e-217dc7fbf2e6.png)
 
-## Concept Design 3                                      
+                                      
 

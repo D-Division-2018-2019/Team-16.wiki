@@ -69,13 +69,55 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 # Glass Box
                                        Fig.3 Glass box
 ![](https://user-images.githubusercontent.com/42574031/45276364-6af5cb00-b4df-11e8-932d-1572e7d7c540.png)
-# 
+ 
  
 
    
                                      Table.3 Morphological Chart 
 ![image](https://user-images.githubusercontent.com/42598655/45264218-d0ea4000-b456-11e8-970b-32d092922747.png)
 
+## Legend
+# Design idea 1:
+* Bluetooth
+* Pen
+* LED'S
+* Aurdino uno
+* IR sensors
+* Laptop
+* Stepper motor
+* Rubber bush
+
+# Design idea 2:
+* Bluetooth
+* Pen
+* Buzzer
+* Resperry pi
+* Obstacle pi
+* Cell phone
+* Servo motor
+* Screw holder
+
+# Design idea 3:
+* Wi-fi 
+* Engraving pen
+* Audio message 
+* ARM micro-controler
+* Obstacle sensor
+* Joy stick
+* Linear motor
+* Screw holder
+
+# Design idea 4:
+* Cable 
+* Pen 
+* LCD display 
+* Aurdino uno
+* IR sensor
+* Laptop
+* Stepper motor
+* Rubber bush  
+  
+ 
 
 
                                        

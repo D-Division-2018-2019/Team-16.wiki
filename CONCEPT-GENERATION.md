@@ -88,43 +88,43 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 ## Legend
 # Design idea 1:
 * Connectivity- Bluetooth
-* Material- Pen
-* LED'S
-* Aurdino uno
-* IR sensors
-* Laptop
-* Stepper motor
-* Rubber bush
+* Designing-    Pen
+* Out-put -     LED'S
+* Controller-   Aurdino uno
+* Senor-        IR sensors
+* Signal processing-Laptop
+* Motors-       Stepper motor
+* Object holder-Rubber bush
 
 # Design idea 2:
-* Automatic Frequency controller device
-* Pen
-* Buzzer
-* Rasperry pi
-* Obstacle sensor
-* Cell phone
-* Servo motor
-* Screw holder
+* Connectivity-Automatic Frequency controller device
+* Designing-Pen
+* Out-put -Buzzer
+* Controller- Rasperry pi
+* Senor-Obstacle sensor
+* Signal processing-Cell phone
+* Motors-Servo motor
+* Object holder-Screw holder
 
 # Design idea 3:
-* Wi-fi 
-* Engraving pen
-* Audio message 
-* ARM micro-controler
-* Obstacle sensor
-* Joy stick
-* Linear motor
-* Screw holder
+* Connectivity-Wi-fi 
+* Designing-Engraving pen
+* Out-put -Audio message 
+* Controller- ARM micro-controler
+* Senor-Obstacle sensor
+* Signal processing-Joy stick
+* Motors-Linear motor
+* Object holder-Screw holder
 
 # Design idea 4:
-* Cable 
-* Pen 
-* LCD display 
-* Aurdino uno
-* IR sensor
-* Laptop
-* Stepper motor
-* Rubber bush  
+* Connectivity-Cable 
+* Designing-Pen 
+* Out-put -LCD display 
+* Controller- Aurdino uno
+* Senor-IR sensor
+* Signal processing-Laptop
+* Motors-Stepper motor
+* Object holder-Rubber bush  
   
  
 

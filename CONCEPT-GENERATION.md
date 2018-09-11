@@ -131,16 +131,31 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 
                                        
 ## Concept Design 1
-
-
 ![ee robot](https://user-images.githubusercontent.com/42495566/45287024-21d05780-b49c-11e8-8dd3-bd5179ed214d.PNG)
-
+Mechanism:
 ##  Concept Design 2
 ![](https://user-images.githubusercontent.com/42598655/45309987-b42b3680-b542-11e8-982e-217dc7fbf2e6.png)
-
+Mechanism:
+* Controller of this design model is through "Raspberry Pi" which connected by USB cables to transfer data.
+* Obstacle sensors are been included to indicate the obstacles in the ongoing process, this also helps the machine to avoid unnecessary interruptions.
+* The machine is enabled with Automatic Frequency controlling device.
+* The device is installed with an buzzer which alarms after completion and at the time of any obstacle.
+ 
 ## Concept Design 3                                      
 ![](https://user-images.githubusercontent.com/42598655/45311130-d8d4dd80-b545-11e8-8f57-e8c4ef68bee0.png)
+Mechanism:
+* Printing objects requires lower guide track for the linear movement of the pen arm.
+* Linear motors are used to move the pen arm along the horizontal x-axis on the upper part of the object.
+* The machine is run through the micro-controller ARM.
+* Voice message is being installed for the indication of completion.
+* The device connected wireless by Wi-fi and controlled by the joystick.
 
 ## Concept Design 4
 
 ![](https://user-images.githubusercontent.com/42598655/45312449-bcd33b00-b549-11e8-80f5-b6848b184c20.png)
+Mechanism:
+* This device is controlled by Arduino UNO.  
+* Output is displayed by LCD display.
+* Pen Arm is made to move along x-axis and z-axis. 
+* It is connected through cables for its efficiency transfer.
+* It is been controlled by computer. 

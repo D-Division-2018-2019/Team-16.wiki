@@ -43,28 +43,21 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 |            |Drum positioning to zero|
 |           |Display ready to draw|
 
-2.**Switch off**:
-
-|User|Machine|
-|-----|----|
-|Switch off|Accept the information|
-|          |Display to off| 
-
-3.**Loading cylindrical object**:
+2.**Loading cylindrical object**:
 
 |User|Machine|
 |----|-------|
 |Placing the cylindrical object.|Sensing the object|
 |Changing of the object|---|
 
-4.**Loading of the pen**:
+3.**Loading of the pen**:
 
 |User|Machine|
 |----|-------|
 |Placing the pen|Holding pen|
 |Removing the pen|Unholding of pen|
 
-5.**Sending the pattern**:
+4.**Sending the pattern**:
 
 |User|Machine|
 |----|-------|

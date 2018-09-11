@@ -133,6 +133,12 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 ## Concept Design 1
 ![ee robot](https://user-images.githubusercontent.com/42495566/45287024-21d05780-b49c-11e8-8dd3-bd5179ed214d.PNG)
 Mechanism:
+* LED's are used for indication for completion as well as if any errors while designing.
+* IR sensors are used to detect unwanted objects and stop the movement of pen arm.
+* The movement of the pen arm is enabled with 3-dimensional designing.
+* Its a drawing machine using 2 bar linkage arm mechanism to draw.
+* The device is controlled by Arduino UNO. 
+* The movement of cylindrical object controlled by stepper motor. 
 ##  Concept Design 2
 ![](https://user-images.githubusercontent.com/42598655/45309987-b42b3680-b542-11e8-982e-217dc7fbf2e6.png)
 Mechanism:

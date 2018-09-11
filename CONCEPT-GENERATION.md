@@ -87,8 +87,8 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 
 ## Legend
 # Design idea 1:
-* Bluetooth
-* Pen
+* Connectivity- Bluetooth
+* Material- Pen
 * LED'S
 * Aurdino uno
 * IR sensors

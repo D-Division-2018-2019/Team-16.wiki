@@ -133,7 +133,7 @@ Mechanism:
 * The device is controlled by Arduino UNO. 
 * The movement of cylindrical object controlled by stepper motor. 
 ##  Concept Design 2
-![](https://user-images.githubusercontent.com/42598655/45309987-b42b3680-b542-11e8-982e-217dc7fbf2e6.png)
+![](https://user-images.githubusercontent.com/42574031/45582299-d5857d00-b8ca-11e8-9f81-63ebbe6e13e8.png)
 Mechanism:
 * Controller of this design model is through "Raspberry Pi" which connected by USB cables to transfer data.
 * Obstacle sensors are been included to indicate the obstacles in the ongoing process, this also helps the machine to avoid unnecessary interruptions.

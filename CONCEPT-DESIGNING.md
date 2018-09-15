@@ -50,8 +50,8 @@
 ||Use of standard parts|0|Datum|
 ||Cost|0|Datum|
 ||Portability|0|Datum|
-|4|Safety|||
-||Easy to use|||
-||Use of standard parts|||
-||Cost|||
-||Portability|||
+|4|Safety|0||
+||Easy to use|++||
+||Use of standard parts|+||
+||Cost|-||
+||Portability|+||

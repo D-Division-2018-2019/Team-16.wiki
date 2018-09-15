@@ -63,3 +63,4 @@
 * Pen loading system
 * Drawing system 
 ## Component Hierarchy
+![](https://user-images.githubusercontent.com/42598655/45582484-7de91080-b8ce-11e8-846a-9d9ba39603bf.png)

@@ -40,11 +40,11 @@
 ||Use of standard parts|--||
 ||Cost|--||
 ||Portability|--||
-|2|Safety|||
-||Easy to use|||
-||Use of standard parts|||
-||Cost|||
-||Portability|||
+|2|Safety|--||
+||Easy to use|+||
+||Use of standard parts|0||
+||Cost|0||
+||Portability|+||
 |3|Safety|0|Datum|
 ||Easy to use|0|Datum|
 ||Use of standard parts|0|Datum|

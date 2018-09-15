@@ -40,11 +40,11 @@
 ||Use of standard parts|--|The are not standard and are not difficult to find.|
 ||Cost|--|Since the parts are not standard it has a high cost|
 ||Portability|--|The machine is heavy so it makes it diffcult to move |
-|2|Safety|--||
-||Easy to use|+||
-||Use of standard parts|0||
-||Cost|0||
-||Portability|+||
+|2|Safety|--|The work piece may fall.|
+||Easy to use|+|Bluetooth is convenient to use |
+||Use of standard parts|0|Both the model contain the standard parts|
+||Cost|0|As both the model contain standard parts their cost are approximate the same|
+||Portability|+|It is easy to move|
 |3|Safety|0|Datum|
 ||Easy to use|0|Datum|
 ||Use of standard parts|0|Datum|

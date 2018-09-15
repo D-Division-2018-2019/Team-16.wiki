@@ -45,11 +45,11 @@
 ||Use of standard parts|||
 ||Cost|||
 ||Portability|||
-|3|Safety|||
-||Easy to use|||
-||Use of standard parts|||
-||Cost|||
-||Portability|||
+|3|Safety|0|Datum|
+||Easy to use|0|Datum|
+||Use of standard parts|0|Datum|
+||Cost|0|Datum|
+||Portability|0|Datum|
 |4|Safety|||
 ||Easy to use|||
 ||Use of standard parts|||

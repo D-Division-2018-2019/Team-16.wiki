@@ -83,7 +83,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 * Connectivity- Bluetooth
 * Designing-    Pen
 * Out-put -     LED'S
-* Controller-   Aurdino uno
+* Controller-   Ardino uno
 * Senor-        IR sensors
 * Signal processing-Laptop
 * Motors-       Stepper motor
@@ -113,7 +113,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
 * Connectivity-Cable 
 * Designing-Pen 
 * Out-put -LCD display 
-* Controller- Aurdino uno
+* Controller- Ardino uno
 * Senor-IR sensor
 * Signal processing-Laptop
 * Motors-Stepper motor

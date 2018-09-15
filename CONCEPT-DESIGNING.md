@@ -35,11 +35,11 @@
 
 |Design idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Safety|||
-||Easy to use|||
-||Use of standard parts|||
-||Cost|||
-||Portability|||
+|1|Safety|-||
+||Easy to use|0||
+||Use of standard parts|--||
+||Cost|--||
+||Portability|--||
 |2|Safety|||
 ||Easy to use|||
 ||Use of standard parts|||

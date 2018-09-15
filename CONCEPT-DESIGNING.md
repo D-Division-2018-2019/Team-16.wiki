@@ -35,11 +35,11 @@
 
 |Design idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Safety|-||
-||Easy to use|0||
-||Use of standard parts|--||
-||Cost|--||
-||Portability|--||
+|1|Safety|-|The pen arm can break and hurt the user|
+||Easy to use|0|ease of use is similar for both models.|
+||Use of standard parts|--|The are not standard and are not difficult to find.|
+||Cost|--|Since the parts are not standard it has a high cost|
+||Portability|--|The machine is heavy so it makes it diffcult to move |
 |2|Safety|--||
 ||Easy to use|+||
 ||Use of standard parts|0||

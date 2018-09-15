@@ -55,3 +55,4 @@
 ||Use of standard parts|+|The parts are standard compared to the Datum model|
 ||Cost|-|LCD screen is quiet coastly|
 ||Portability|+|Since it is lighter it is easy to move|
+## Clustering

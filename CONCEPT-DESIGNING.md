@@ -50,8 +50,8 @@
 ||Use of standard parts|0|Datum|
 ||Cost|0|Datum|
 ||Portability|0|Datum|
-|4|Safety|0||
-||Easy to use|++||
-||Use of standard parts|+||
-||Cost|-||
-||Portability|+||
+|4|Safety|0|Both the bodies are safe|
+||Easy to use|++|It is easy to fit the work piece in this model|
+||Use of standard parts|+|The parts are standard compared to the Datum model|
+||Cost|-|LCD screen is quiet coastly|
+||Portability|+|Since it is lighter it is easy to move|

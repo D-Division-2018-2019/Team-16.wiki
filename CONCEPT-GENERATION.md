@@ -141,7 +141,7 @@ Mechanism:
 * The device is installed with an buzzer which alarms after completion and at the time of any obstacle.
  
 ## Concept Design 3                                      
-![](https://user-images.githubusercontent.com/42598655/45311130-d8d4dd80-b545-11e8-8f57-e8c4ef68bee0.png)
+![](https://user-images.githubusercontent.com/42598655/45581848-75d7a380-b8c3-11e8-96c7-ef0ce2197289.png)
 Mechanism:
 * Printing objects requires lower guide track for the linear movement of the pen arm.
 * Linear motors are used to move the pen arm along the horizontal x-axis on the upper part of the object.
@@ -150,7 +150,6 @@ Mechanism:
 * The device connected wireless by Wi-fi and controlled by the joystick.
 
 ## Concept Design 4
-
 ![](https://user-images.githubusercontent.com/42598655/45312449-bcd33b00-b549-11e8-80f5-b6848b184c20.png)
 Mechanism:
 * This device is controlled by Arduino UNO.  

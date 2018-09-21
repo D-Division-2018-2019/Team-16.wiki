@@ -58,7 +58,7 @@
 ## Clustering
 ![](https://user-images.githubusercontent.com/42598655/45582204-6eb39400-b8c9-11e8-826f-199e4ce9b1a3.png)
 ## List of sub systems 
-* Switching system
+* Power system
 * Object loading system
 * Pen loading system
 * Drawing system 

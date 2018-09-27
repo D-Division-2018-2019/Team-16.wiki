@@ -85,10 +85,12 @@
 
 |Object loading unit|   |Power supply unit|Pen holding unit|Drawing unit|
 |-------------------|---|----------|----------------|------------|
-|                     |MATERIAL|||| 
+|                     |MATERIAL|0||| 
 |           |DATA||||
 |           |ENERGY|||
 | |SPATIAL ARRANGEMENT|||
+
+3.
 
 
 

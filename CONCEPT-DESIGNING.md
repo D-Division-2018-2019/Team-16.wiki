@@ -75,7 +75,7 @@
 |         |ENERGY|1 |1|1|
 | |SPATIAL ARRANGEMENT|0|0|0|
 
-# JUSTIFICATION
+**Justification**
 **Power supply unit to Object loading unit **(ENERGY)-Power supply unit supplies power to object loading unit to load the object.
 **power supply unit to pen loading unit**(ENERGY)-power supply unit supplies power to pen loading unit to load the pen
 **power supply unit to drawing unit **(ENERGY)-power supply unit supplies power to drawing unit to draw.
@@ -90,7 +90,7 @@
 |           |ENERGY|1|0|0|
 |           |SPATIAL ARRANGEMENT|0|0|0|
 
-# JUSTIFICATION
+**Justification**
 
 3.**PEN HOLDING UNIT**
 
@@ -102,6 +102,9 @@
 |                |SPATIAL ARRANGEMENT||||
 
 
+**Justification**
+
+
 4.**DRAWING UNIT**
 
 |Drawing unit|   |power supply unit|object loading unit|Pen loading unit|
@@ -110,6 +113,8 @@
 |            |DATA||||
 |            |ENERGY||||
 |            |SPATIAL ARRANGEMENT||||
+
+**Justification**
 
 
 

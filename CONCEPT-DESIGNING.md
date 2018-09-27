@@ -53,12 +53,12 @@
 |4|Safety|0|Both the bodies are safe|
 ||Easy to use|++|It is easy to fit the work piece in this model|
 ||Use of standard parts|+|The parts are standard compared to the Datum model|
-||Cost|-|LCD screen is quiet coastly|
+||Cost|-|LCD screen is quiet costly|
 ||Portability|+|Since it is lighter it is easy to move|
 ## Clustering
 ![](https://user-images.githubusercontent.com/42598655/45582204-6eb39400-b8c9-11e8-826f-199e4ce9b1a3.png)
 ## List of sub systems 
-* Power system unit
+* Power supply unit
 * Object loading unit
 * Pen loading unit
 * Drawing unit 
@@ -66,23 +66,26 @@
 ![](https://user-images.githubusercontent.com/42598655/45582484-7de91080-b8ce-11e8-846a-9d9ba39603bf.png)
 
 ## Interactions between the subsystems:
-1.**POWER UNIT**
+1.**POWER SUPPLY UNIT**
 
-|Power unit|              |Object loading unit|Pen loading unit|Drawing unit|
-|----------|--------------|-------------------|----------------|------------|
-|           |MATERIAL|  0|0|0|
+|Power supply unit|              |Object loading unit|Pen loading unit|Drawing unit|
+|-----------------|--------------|-------------------|----------------|------------|
+|           |MATERIAL|0|0|0|
 |        |DATA|0|0|0|
 |         |ENERGY|1 |1|1|
 | |SPATIAL ARRANGEMENT|0|0|0|
 
 # JUSTIFICATION
+**Power supply unit to Object loading unit **(ENERGY)-Power supply unit supplies power to object loading unit to load the object.
+**power supply unit to pen loading unit**(ENERGY)-power supply unit supplies power to pen loading unit to load the pen
+**power supply unit to drawing unit **(ENERGY)-power supply unit supplies power to drawing unit to draw.
 
 
 2.**OBJECT LOADING UNIT**
 
-|Object loading unit|   |Power unit|Pen holding unit|Drawing unit|
+|Object loading unit|   |Power supply unit|Pen holding unit|Drawing unit|
 |-------------------|---|----------|----------------|------------|
-|                     |MATERIAL||||
+|                     |MATERIAL|||| 
 |           |DATA||||
 |           |ENERGY|||
 | |SPATIAL ARRANGEMENT|||

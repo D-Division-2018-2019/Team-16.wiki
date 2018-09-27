@@ -71,9 +71,9 @@
 |Power system|              |Object loading system|Pen loading system|Drawing system|
 |------------|--------------|---------------------|------------------|--------------|
 |           |MATERIAL|  0|0|0|
-|        |DATA||||
-|         |ENERGY| |||
-| |SPATIAL ARRANGEMENT||||
+|        |DATA|0|0|0|
+|         |ENERGY|1 |1|1|
+| |SPATIAL ARRANGEMENT|0|0|0|
 
 # JUSTIFICATION
 

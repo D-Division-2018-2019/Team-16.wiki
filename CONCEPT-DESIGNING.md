@@ -64,3 +64,9 @@
 * Drawing system 
 ## Component Hierarchy
 ![](https://user-images.githubusercontent.com/42598655/45582484-7de91080-b8ce-11e8-846a-9d9ba39603bf.png)
+
+## Interactions between the subsystems:
+1.**POWER SYSTEM**
+|Power system|             |Object loading unit|Pen loading unit|Drawing unit|
+|------------|             |-------------------|----------------|------------|
+||MATERIAL||0|0|0|

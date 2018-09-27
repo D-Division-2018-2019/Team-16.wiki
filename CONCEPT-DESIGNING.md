@@ -64,7 +64,7 @@
 * Drawing unit 
 ## Component Hierarchy
 ![](https://user-images.githubusercontent.com/42598655/45582484-7de91080-b8ce-11e8-846a-9d9ba39603bf.png)
-
+### 
 ## Interactions between the subsystems:
 1.**POWER SUPPLY UNIT**
 
@@ -92,6 +92,24 @@
 
 # JUSTIFICATION
 
+3.**PEN HOLDING UNIT**
+
+|Pen holding unit|    |power supply unit|object loading unit|Drawing unit|
+|----------------|----|-----------------|-------------------|------------|
+|                |MATERIAL||||
+|                |DATA||||
+|                |ENERGY||||
+|                |SPATIAL ARRANGEMENT||||
+
+
+4.**DRAWING UNIT**
+
+|Drawing unit|   |power supply unit|object loading unit|Pen loading unit|
+|------------|---|-----------------|-------------------|----------------|
+|            |MATERIAL||||
+|            |DATA||||
+|            |ENERGY||||
+|            |SPATIAL ARRANGEMENT||||
 
 
 

@@ -67,6 +67,30 @@
 
 ## Interactions between the subsystems:
 1.**POWER SYSTEM**
-|Power system|             |Object loading unit|Pen loading unit|Drawing unit|
-|------------|             |-------------------|----------------|------------|
-||MATERIAL||0|0|0|
+
+|Power system|              |Object loading system|Pen loading system|Drawing system|
+|------------|--------------|---------------------|------------------|==------------|
+|           |MATERIAL|  0|0|0|
+|        |DATA||||
+|         |ENERGY| |||
+| |SPATIAL ARRANGEMENT||||
+
+# JUSTIFICATION
+
+
+2.**OBJECT LOADING SYSTEM**
+
+|Object loading system|   |Power system|Pen holding system|Drawing system|
+|---------------------|---|------------|------------------|--------------|
+|                     |MATERIAL||||
+|           |DATA||||
+|           |ENERGY|||
+| |SPATIAL ARRANGEMENT|||
+
+
+
+
+
+
+
+

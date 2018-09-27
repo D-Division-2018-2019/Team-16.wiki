@@ -58,18 +58,18 @@
 ## Clustering
 ![](https://user-images.githubusercontent.com/42598655/45582204-6eb39400-b8c9-11e8-826f-199e4ce9b1a3.png)
 ## List of sub systems 
-* Power system
-* Object loading system
-* Pen loading system
-* Drawing system 
+* Power system unit
+* Object loading unit
+* Pen loading unit
+* Drawing unit 
 ## Component Hierarchy
 ![](https://user-images.githubusercontent.com/42598655/45582484-7de91080-b8ce-11e8-846a-9d9ba39603bf.png)
 
 ## Interactions between the subsystems:
-1.**POWER SYSTEM**
+1.**POWER UNIT**
 
-|Power system|              |Object loading system|Pen loading system|Drawing system|
-|------------|--------------|---------------------|------------------|--------------|
+|Power unit|              |Object loading unit|Pen loading unit|Drawing unit|
+|----------|--------------|-------------------|----------------|------------|
 |           |MATERIAL|  0|0|0|
 |        |DATA|0|0|0|
 |         |ENERGY|1 |1|1|
@@ -78,10 +78,10 @@
 # JUSTIFICATION
 
 
-2.**OBJECT LOADING SYSTEM**
+2.**OBJECT LOADING UNIT**
 
-|Object loading system|   |Power system|Pen holding system|Drawing system|
-|---------------------|---|------------|------------------|--------------|
+|Object loading unit|   |Power unit|Pen holding unit|Drawing unit|
+|-------------------|---|----------|----------------|------------|
 |                     |MATERIAL||||
 |           |DATA||||
 |           |ENERGY|||

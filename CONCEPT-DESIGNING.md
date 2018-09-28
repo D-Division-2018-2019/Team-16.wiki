@@ -96,10 +96,10 @@
 
 |Pen holding unit|    |power supply unit|object loading unit|Drawing unit|
 |----------------|----|-----------------|-------------------|------------|
-|                |MATERIAL||||
-|                |DATA||||
-|                |ENERGY||||
-|                |SPATIAL ARRANGEMENT||||
+|                |MATERIAL|1|1|0|
+|                |DATA|1|0|0|
+|                |ENERGY|1|0|1|
+|                |SPATIAL ARRANGEMENT|0|0|1|
 
 
 **Justification**

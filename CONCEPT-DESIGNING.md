@@ -102,8 +102,11 @@
 |                |SPATIAL ARRANGEMENT|0|0|1|
 
 
+
 **Justification**
 
+Pen loading unit to power supply unit(MATERIAL):Pen loading unit draws power supply unit.
+Pen loading unit to object loading 
 
 4.**DRAWING UNIT**
 

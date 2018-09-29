@@ -109,10 +109,10 @@
 
 |Drawing unit|   |power supply unit|object loading unit|Pen loading unit|
 |------------|---|-----------------|-------------------|----------------|
-|            |MATERIAL||||
-|            |DATA||||
-|            |ENERGY||||
-|            |SPATIAL ARRANGEMENT||||
+|            |MATERIAL|0|1|1|
+|            |DATA|1|1|1|
+|            |ENERGY|0|1|1|
+|            |SPATIALARRANGEMENT|0|0|0|
 
 **Justification**
 

@@ -97,28 +97,31 @@
 |Pen holding unit|    |power supply unit|object loading unit|Drawing unit|
 |----------------|----|-----------------|-------------------|------------|
 |                |MATERIAL|1|1|0|
-|                |DATA|1|0|0|
+|                |DATA|0|0|0|
 |                |ENERGY|1|0|1|
-|                |SPATIAL ARRANGEMENT|0|0|1|
+|                |SPATIAL ARRANGEMENT|0|0|0|
 
 
 
 **Justification**
 
 Pen loading unit to power supply unit(MATERIAL):Pen loading unit draws power supply unit.
-Pen loading unit to object loading 
-
+Pen loading unit to object loading(MATERIAL):Pen loading unit and object loading unit are placed besides.
+Pen loading unit to power supply(ENERGY):Pen loading unit is connected to stepper motor which is connected to power supply.
 4.**DRAWING UNIT**
 
 |Drawing unit|   |power supply unit|object loading unit|Pen loading unit|
 |------------|---|-----------------|-------------------|----------------|
-|            |MATERIAL|0|1|1|
-|            |DATA|1|1|1|
-|            |ENERGY|0|1|1|
-|            |SPATIALARRANGEMENT|0|0|0|
+|            |MATERIAL|0|0|0|
+|            |DATA|0|0|1|
+|            |ENERGY|0|0|1|
+|            |SPATIAL ARRANGEMENT|0|0|0|
 
 **Justification**
-
+Drawing unit to pen loading unit(DATA):Information sent from micro-controller to drawing unit.
+Drawing unit to pen loading unit(ENERGY):Energy is transferred from drawing unit through motors to the pen loading unit.
+ 
+ 
 
 
 

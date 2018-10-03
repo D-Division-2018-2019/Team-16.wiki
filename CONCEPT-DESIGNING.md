@@ -76,9 +76,9 @@
 | |SPATIAL ARRANGEMENT|0|0|0|
 
 **Justification**
-**Power supply unit to Object loading unit **(ENERGY)-Power supply unit supplies power to object loading unit to load the object.
-**power supply unit to pen loading unit**(ENERGY)-power supply unit supplies power to pen loading unit to load the pen
-**power supply unit to drawing unit **(ENERGY)-power supply unit supplies power to drawing unit to draw.
+*Power supply unit to Object loading unit **(ENERGY)-Power supply unit supplies power to object loading unit to load the object.
+*power supply unit to pen loading unit**(ENERGY)-power supply unit supplies power to pen loading unit to load the pen
+*power supply unit to drawing unit **(ENERGY)-power supply unit supplies power to drawing unit to draw.
 
 
 2.**OBJECT LOADING UNIT**
@@ -91,6 +91,7 @@
 |           |SPATIAL ARRANGEMENT|0|0|0|
 
 **Justification**
+* Object loading unit receives energy from power supply unit.
 
 3.**PEN HOLDING UNIT**
 
@@ -105,9 +106,9 @@
 
 **Justification**
 
-Pen loading unit to power supply unit(MATERIAL):Pen loading unit draws power supply unit.
-Pen loading unit to object loading(MATERIAL):Pen loading unit and object loading unit are placed besides.
-Pen loading unit to power supply(ENERGY):Pen loading unit is connected to stepper motor which is connected to power supply.
+* Pen loading unit to power supply unit(MATERIAL):Pen loading unit draws power supply unit.
+* Pen loading unit to object loading(MATERIAL):Pen loading unit and object loading unit are placed besides.
+* Pen loading unit to power supply(ENERGY):Pen loading unit is connected to stepper motor which is connected to power supply.
 4.**DRAWING UNIT**
 
 |Drawing unit|   |power supply unit|object loading unit|Pen loading unit|
@@ -118,8 +119,8 @@ Pen loading unit to power supply(ENERGY):Pen loading unit is connected to steppe
 |            |SPATIAL ARRANGEMENT|0|0|0|
 
 **Justification**
-Drawing unit to pen loading unit(DATA):Information sent from micro-controller to drawing unit.
-Drawing unit to pen loading unit(ENERGY):Energy is transferred from drawing unit through motors to the pen loading unit.
+* Drawing unit to pen loading unit(DATA):Information sent from micro-controller to drawing unit.
+* Drawing unit to pen loading unit(ENERGY):Energy is transferred from drawing unit through motors to the pen loading unit.
  
  
 

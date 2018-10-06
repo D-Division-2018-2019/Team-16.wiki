@@ -67,25 +67,28 @@
 ## Interactions between the subsystems:
 1.**USER INTERACTION UNIT**
 
-|User interaction unit|              |Object loading unit|Pen loading unit|Drawing unit|
-|-----------------|--------------|-------------------|----------------|------------|
-|           |MATERIAL||||
-|        |DATA||||
-|         |ENERGY||||
-| |SPATIAL ARRANGEMENT||||
+|User interaction unit|              |Object loading unit|Drawing unit|
+|---------------------|--------------|-------------------|------------|
+|           |MATERIAL|1|0|
+|        |DATA|0|1|
+|         |ENERGY|0|1|
+| |SPATIAL ARRANGEMENT|0|0|
+
 
 **Justification**
-
+User interaction unit to object loading unit(MATERIAL):user loads the object to object loading unit;
+User interaction unit to drawing unit(ENERGY):User provide power supply to the drawing unit.
+User interaction unit to drawing unit(DATA):User commands drawing unit to draw.
 
 
 2.**OBJECT LOADING UNIT**
 
-|Object loading unit|   |Power supply unit|Pen holding unit|Drawing unit|
-|-------------------|---|----------|----------------|------------|
-|                     |MATERIAL|0|0|0| 
-|           |DATA|0|0|0|
-|           |ENERGY|1|0|0|
-|           |SPATIAL ARRANGEMENT|0|0|0|
+|Object loading unit|   |User interaction unit|Drawing unit|
+|-------------------|---|---------------------|------------|
+|                     |MATERIAL|0|0| 
+|           |DATA|0|0|
+|           |ENERGY|1|0|
+|           |SPATIAL ARRANGEMENT|0|0|
 
 **Justification**
 * Object loading unit receives energy from power supply unit.

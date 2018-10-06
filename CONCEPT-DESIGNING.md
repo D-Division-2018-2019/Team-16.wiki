@@ -95,12 +95,12 @@ User interaction unit to drawing unit(DATA):User commands drawing unit to draw.
 
 3.**DRAWING UNIT**
 
-|Drawing unit|   |power supply unit|object loading unit|Pen loading unit|
-|------------|---|-----------------|-------------------|----------------|
-|            |MATERIAL|0|0|0|
-|            |DATA|0|0|1|
-|            |ENERGY|0|0|1|
-|            |SPATIAL ARRANGEMENT|0|0|0|
+|Drawing unit|   |User interaction unit|object loading unit|
+|------------|---|---------------------|-------------------|
+|            |MATERIAL|0|0|
+|            |DATA|0|0|
+|            |ENERGY|0|0|0|
+|            |SPATIAL ARRANGEMENT|0|0|
 
 **Justification**
 * Drawing unit to pen loading unit(DATA):Information sent from micro-controller to drawing unit.

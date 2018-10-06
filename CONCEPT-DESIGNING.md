@@ -100,7 +100,7 @@ User interaction unit to drawing unit(DATA):User commands drawing unit to draw.
 |            |MATERIAL|1|0|
 |            |DATA|1|1|
 |            |ENERGY|1|0|0|
-|            |SPATIAL ARRANGEMENT|1|0|
+|            |SPATIAL ARRANGEMENT|0|0|
 
 **Justification**
 * Drawing unit to pen loading unit(DATA):Information sent from micro-controller to drawing unit.

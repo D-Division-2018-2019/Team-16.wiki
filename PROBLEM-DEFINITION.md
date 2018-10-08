@@ -58,7 +58,7 @@
 * Make a cylindrical drawing robot,which can draw all the type of patterns and that can be controlled wirelessly .It should be user friendly.The robot should be stable during printing the patterns on cylindrical objects such as vase,glass, bottels etc.It should be shockproof and should be connected wirelessly to the devices.
 ## 1.3 Identify constraints
  1. It should not exceed more than 4000 INR
- 2. The cylindrical object should have  minimum diameter 15cm 
+ 2. The cylindrical object should have  minimum diameter 4cm-8cm 
  3. The pattern should be drawn within 15 minutes
  4.  It should minimum work for 3 hours
 ## Problem definition version 1.2

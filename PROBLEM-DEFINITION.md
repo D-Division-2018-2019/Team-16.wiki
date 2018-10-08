@@ -60,7 +60,8 @@
  1. It should not exceed more than 4000 INR
  2. The cylindrical object should have  minimum diameter 4cm-8cm 
  3. The pattern should be drawn within 15 minutes
- 4.  It should minimum work for 3 hours
+ 4. It should minimum work for 3 hours
+ 5. The cylindrical object should have a lenght of 15cm 
 ## Problem definition version 1.2
    *  Design a cylindrical drawing robot for industrial usage which can be controlled wirelessly. The robot should be user friendly which can be operated easily.It should be stable and draw the desired number of drawings and patterns with the short duration of time and it should be shockproof and should be easy to use to code the pattern. Its cost should be less than 4000 INR. It should work for minimum 3 hours.The device should work on a object having diameter of 15cm and robot should be connected through bluetooth devices.
 

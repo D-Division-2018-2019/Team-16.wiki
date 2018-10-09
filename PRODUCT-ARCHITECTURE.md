@@ -45,16 +45,16 @@
 ||Use of standard parts|0|Both the model contain the standard parts|
 ||Cost|0|As both the model contain standard parts their cost are approximate the same|
 ||Portability|+|It is easy to move|
-|3|Safety|0|Datum|
-||Easy to use|0|Datum|
-||Use of standard parts|0|Datum|
-||Cost|0|Datum|
-||Portability|0|Datum|
-|4|Safety|0|Both the bodies are safe|
+|3|Safety|0|Both the bodies are safe|
 ||Easy to use|++|It is easy to fit the work piece in this model|
 ||Use of standard parts|+|The parts are standard compared to the Datum model|
 ||Cost|-|LCD screen is quiet costly|
 ||Portability|+|Since it is lighter it is easy to move|
+|4|Safety|0|Datum|
+||Easy to use|0|Datum|
+||Use of standard parts|0|Datum|
+||Cost|0|Datum|
+||Portability|0|Datum|
 ## Clustering
 ![](https://user-images.githubusercontent.com/42598655/45582204-6eb39400-b8c9-11e8-826f-199e4ce9b1a3.png)
 ## List of sub systems 

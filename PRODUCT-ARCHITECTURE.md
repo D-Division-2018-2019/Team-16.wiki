@@ -22,11 +22,11 @@
 ## PUGH Chart:
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
-|Safety| -       |-- |Datum |0 |
-|Easy to use|0 |+  |Datum |++ |
-|Use of standard parts|-- |0 |Datum|+|
-|portable|--|0|Datum|-|
-|Cost|-- |+|Datum|+|
+|Safety| -       |-- |0 |Datum |
+|Easy to use|0 |+  |++ |Datum|
+|Use of standard parts|-- |0 |+|Datum|
+|portable|--|0|-|Datum|
+|Cost|-- |+|+|Datum|
 |**+ Score**|6|11|0|26|
 |**- Score**|26|14|0|4|
 |**Total**|-20|-3|0|22|

@@ -27,9 +27,9 @@
 |Use of standard parts|-- |0 |+|Datum|
 |portable|--|0|-|Datum|
 |Cost|-- |+|+|Datum|
-|**+ Score**|6|11|0|26|
-|**- Score**|26|14|0|4|
-|**Total**|-20|-3|0|22|
+|**+ Score**|6|11|26|0|
+|**- Score**|26|14|4|0|
+|**Total**|-20|-3|22|0|
 
 # The best concept selected is:
 

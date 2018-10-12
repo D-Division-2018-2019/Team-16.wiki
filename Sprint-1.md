@@ -1,6 +1,14 @@
 # Circuit Diagram
 ![](https://user-images.githubusercontent.com/42493993/46819347-23de4c80-cda1-11e8-90c0-599099e5f0ae.png)
 
+
+FLOWCHART
+
+![flowchartsprint1](https://user-images.githubusercontent.com/42574031/46868483-14fda580-ce46-11e8-8460-8d612e4c0300.PNG)
+
+
+
+
 BILL OF MATERIALS
 
 |SI.No|Part Name|Material with which the part is made|Description about part|Quantity required|Fabrication process|

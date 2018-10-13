@@ -13,7 +13,7 @@ BILL OF MATERIALS
 
 |SI.No|Part Name|Material with which the part is made|Description about part|Quantity required|Fabrication process|
 |-----|---------|------------------------------------|----------------------|-----------------|-------------------|
-|1|Microcontroller|Arduino Uno|-|1|-|
+|1|Microcontroller|Arduino UNO|-|1|-|
 |2|Stepper motor|-|-|1|-|
 |3|Servo motor|-|-|1|-|  
 |4|Breadboard|-|Full board|1|-|
@@ -25,4 +25,5 @@ BILL OF MATERIALS
 |10|Nuts and bolts|||||
 |11|particle board|||1||
 |12|Side studs|-|-|4||
-|13|Lead screw|||1|| |
+|13|Lead screw|||1|| 
+|14|Pen holding unit|Acrylic sheet||||

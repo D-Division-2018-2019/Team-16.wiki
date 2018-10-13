@@ -14,16 +14,16 @@ BILL OF MATERIALS
 |SI.No|Part Name|Material with which the part is made|Description about part|Quantity required|Fabrication process|
 |-----|---------|------------------------------------|----------------------|-----------------|-------------------|
 |1|Microcontroller|Arduino UNO|-|1|-|
-|2|Stepper motor|-|-|1|-|
+|2|Stepper motor|-||1|-|
 |3|Servo motor|-|-|1|-|  
 |4|Breadboard|-|Full board|1|-|
 |5|Jumper wires pack |-|M/M and M/F|
 |6|Ball bearings|||2||
 |7|Motor clamps|||2||
-|8|Adaptor|||1||
+|8|Adaptor||12v|1||
 |9|Relay|||1||
-|10|Nuts and bolts|||||
+|10|Nuts and bolts||5mm,8mm;d=8mm,l=35mm|16,2;2||
 |11|particle board|||1||
-|12|Side studs|-|-|4||
-|13|Lead screw|||1|| 
-|14|Pen holding unit|Acrylic sheet||||
+|12|Side studs|-|l=25cm,d=5mm|4||
+|13|Lead screw||l=25cm,d=8mm|1|| 
+|14|Pen holding unit|Acrylic sheet|||Laser cutting machine|

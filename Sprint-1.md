@@ -24,6 +24,6 @@ BILL OF MATERIALS
 |9|Relay|||1||
 |10|Nuts and bolts||5mm,8mm;d=8mm,l=35mm|16,2;2||
 |11|particle board|||1||
-|12|Side studs|-|l=25cm,d=5mm|4||
+|12|Side studs|metal|l=25cm,d=5mm|4||
 |13|Lead screw||l=25cm,d=8mm|1|| 
 |14|Pen holding unit|Acrylic sheet|||Laser cutting machine|

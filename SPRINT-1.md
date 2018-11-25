@@ -27,4 +27,4 @@ BILL OF MATERIALS
 |12|Side studs|metal|l=25cm,d=5mm|4|Lathe machine|
 |13|Lead screw||l=25cm,d=8mm|2|Lathe machine| 
 |14|Pen holding unit|Acrylic sheet|||Laser cutting machine|
-|15|I C Shield|||1||
+|15|Motor driver||L298n|1||

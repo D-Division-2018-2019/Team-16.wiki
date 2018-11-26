@@ -3,6 +3,8 @@
 
 
 FLOWCHART
+![flowchartsprint1](https://user-images.githubusercontent.com/42495566/48994130-69a76800-f0f6-11e8-9b99-7f020d8e7e7e.PNG)
+
 
 
 

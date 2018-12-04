@@ -14,6 +14,11 @@
 
 <img width="621" alt="2018-12-04 3 1" src="https://user-images.githubusercontent.com/42598655/49458670-49bd2600-f813-11e8-824f-15f75fd83a12.png">
 
+<img width="621" alt="2018-12-04 3" src="https://user-images.githubusercontent.com/42598655/49458771-7ec97880-f813-11e8-9981-352e3339b5f0.png">
+
+<img width="697" alt="2018-12-04 4" src="https://user-images.githubusercontent.com/42598655/49458816-9274df00-f813-11e8-8c96-7adac789b241.png">
+
+
 
 
 

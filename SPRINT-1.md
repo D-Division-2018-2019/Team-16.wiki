@@ -12,6 +12,9 @@
 
 <img width="717" alt="2018-12-04 2" src="https://user-images.githubusercontent.com/42598655/49458545-0662b780-f813-11e8-9ce4-c89ad1df7f39.png">
 
+<img width="621" alt="2018-12-04 3 1" src="https://user-images.githubusercontent.com/42598655/49458670-49bd2600-f813-11e8-824f-15f75fd83a12.png">
+
+
 
 
 

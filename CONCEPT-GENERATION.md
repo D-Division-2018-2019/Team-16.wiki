@@ -78,7 +78,7 @@ Design an efficient cylindrical drawing robot for an industry were it can be pro
                                      Table.3 Morphological Chart 
 ![image](https://user-images.githubusercontent.com/42574031/45305855-d4ee8e80-b538-11e8-8b58-aceb55d61013.png)
 
-## Legend
+
 # Design idea 1:
 * Connectivity- Bluetooth
 * Designing-    Pen
